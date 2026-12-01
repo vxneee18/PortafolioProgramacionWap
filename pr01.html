@@ -7,6 +7,134 @@
     <link rel="stylesheet" href="css/styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .pr-meta-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1rem;
+            background: rgba(0, 0, 0, 0.35);
+            padding: 1.5rem;
+            border-radius: 12px;
+            border: 1px solid var(--card-border);
+            margin-bottom: 2.5rem;
+        }
+        .pr-meta-item span {
+            display: block;
+            font-size: 0.78rem;
+            color: var(--accent-purple);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-weight: 600;
+        }
+        .pr-meta-item strong {
+            font-size: 0.95rem;
+            color: var(--text-main);
+        }
+        .pr-section {
+            margin-bottom: 3rem;
+        }
+        .pr-section h3 {
+            color: var(--light-purple);
+            font-size: 1.45rem;
+            margin-bottom: 1.2rem;
+            border-bottom: 1px solid var(--card-border);
+            padding-bottom: 0.6rem;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+        .step-box {
+            background: rgba(0, 0, 0, 0.32);
+            border: 1px solid var(--card-border);
+            border-left: 4px solid var(--primary-purple);
+            border-radius: 10px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .step-box h4 {
+            color: var(--accent-purple);
+            font-size: 1.1rem;
+            margin-bottom: 0.8rem;
+        }
+        .step-box p {
+            color: var(--text-muted);
+            font-size: 0.94rem;
+            text-align: justify;
+            margin-bottom: 0.65rem;
+        }
+        .step-box ul, .step-box ol {
+            margin-left: 1.5rem;
+            color: var(--text-muted);
+            font-size: 0.93rem;
+            text-align: justify;
+        }
+        .step-box li {
+            margin-bottom: 0.5rem;
+        }
+        .step-box strong {
+            color: var(--text-main);
+        }
+        code {
+            background: rgba(157, 78, 221, 0.18);
+            color: #e0aaff;
+            padding: 0.15rem 0.45rem;
+            border-radius: 5px;
+            font-family: Consolas, Monaco, 'Courier New', monospace;
+            font-size: 0.86em;
+        }
+        .video-wrapper {
+            background: rgba(0, 0, 0, 0.5);
+            border: 1px solid var(--card-border);
+            border-radius: 14px;
+            padding: 1.25rem;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.45);
+        }
+        .video-wrapper video {
+            width: 100%;
+            max-height: 520px;
+            border-radius: 10px;
+            background: #000;
+            outline: none;
+        }
+        .pr-table-wrapper {
+            overflow-x: auto;
+            margin: 1.5rem 0;
+            border-radius: 12px;
+            border: 1px solid var(--card-border);
+        }
+        .pr-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.88rem;
+            background: rgba(0, 0, 0, 0.38);
+        }
+        .pr-table th, .pr-table td {
+            padding: 0.9rem 1rem;
+            text-align: left;
+            border-bottom: 1px solid rgba(123, 44, 191, 0.25);
+            vertical-align: top;
+        }
+        .pr-table th {
+            background: rgba(90, 24, 154, 0.45);
+            color: var(--accent-purple);
+            font-weight: 600;
+        }
+        .pr-table tr:hover {
+            background: rgba(123, 44, 191, 0.12);
+        }
+        .sev-badge {
+            padding: 0.2rem 0.65rem;
+            border-radius: 12px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            display: inline-block;
+            white-space: nowrap;
+        }
+        .sev-alta { background: rgba(255, 152, 0, 0.2); color: #FFB74D; border: 1px solid #FF9800; }
+        .sev-media { background: rgba(255, 193, 7, 0.2); color: #FFD54F; border: 1px solid #FFC107; }
+        .sev-ok { background: rgba(76, 175, 80, 0.2); color: #81C784; border: 1px solid #4CAF50; }
+    </style>
 </head>
 <body>
     <div class="bg-animation">
@@ -38,7 +166,7 @@
         </div>
     </header>
 
-    <main class="main-content" style="max-width: 900px; margin-top: 150px;">
+    <main class="main-content" style="max-width: 1050px; margin-top: 150px;">
         <div style="margin-bottom: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
             <a href="proyectos.html" class="download-btn" style="margin: 0; padding: 0.6rem 1.3rem; font-size: 0.9rem;">
                 <i class="fas fa-arrow-left"></i> Volver a Proyectos
@@ -49,12 +177,193 @@
         </div>
 
         <div class="card reveal" style="padding: 3rem;">
-            <h2 style="color: var(--light-purple); font-size: 2rem; margin-bottom: 1rem; border-bottom: 1px solid var(--card-border); padding-bottom: 1rem;">
-                PR01: De la teoría a la práctica — Walkthrough en acción (guía y video)
+            <h2 style="color: var(--light-purple); font-size: 2rem; margin-bottom: 0.4rem;">
+                PR01. DE LA TEORÍA A LA PRÁCTICA: WALKTHROUGH EN ACCIÓN
             </h2>
-            <p style="color: var(--text-muted); text-align: justify;">
-                Espacio reservado para la guía técnica y el video de demostración del Proyecto Integrador PR01.
+            <p style="color: var(--accent-purple); font-size: 1.15rem; font-weight: 600; margin-bottom: 1.5rem; border-bottom: 1px solid var(--card-border); padding-bottom: 1rem;">
+                Guía Técnica y Video Demostrativo — Evaluación de Seguridad de Servicios Web y API REST
             </p>
+
+            <!-- Metadatos del Proyecto -->
+            <div class="pr-meta-grid">
+                <div class="pr-meta-item">
+                    <span>Estudiante</span>
+                    <strong>Karla Vanessa Gonzalez Espinoza (182928)</strong>
+                </div>
+                <div class="pr-meta-item">
+                    <span>Proyecto</span>
+                    <strong>PR01 — Guía Técnica y Video</strong>
+                </div>
+                <div class="pr-meta-item">
+                    <span>Asignatura</span>
+                    <strong>CNO IV — Seguridad Informática</strong>
+                </div>
+                <div class="pr-meta-item">
+                    <span>Docente</span>
+                    <strong>Mtro. Servando López Contreras</strong>
+                </div>
+                <div class="pr-meta-item">
+                    <span>Entorno Evaluado</span>
+                    <strong>Laboratorio VirtualBox Aislado (Debian 10 / Snakeoil)</strong>
+                </div>
+                <div class="pr-meta-item">
+                    <span>Estándares de Referencia</span>
+                    <strong>OWASP API Top 10, RFC 7231, NIST SP 800-63B</strong>
+                </div>
+            </div>
+
+            <!-- 1. INTRODUCCIÓN Y OBJETIVO GENERAL -->
+            <section class="pr-section">
+                <h3><i class="fas fa-bullseye"></i> 1. Introducción y Objetivo General</h3>
+                <p style="text-align: justify; color: var(--text-muted); margin-bottom: 1rem;">
+                    El presente proyecto integrador documenta, mediante una guía estructurada y un video demostrativo, la evaluación de seguridad practicada en un entorno de laboratorio virtual completamente aislado sobre una aplicación web basada en arquitectura <strong>API REST</strong> (<em>Good Tech Inc.'s Snake Oil Project</em> desplegada sobre <code>Debian 10</code>).
+                </p>
+                <p style="text-align: justify; color: var(--text-muted);">
+                    El objetivo consiste en aplicar los fundamentos de segmentación de red, inventario de servicios, análisis del protocolo HTTP (<code>RFC 7231</code>), revisión de mecanismos de autenticación con tokens <strong>JWT</strong> (<em>JSON Web Tokens</em>) y evaluación de la robustez criptográfica del algoritmo <code>PBKDF2-SHA256</code>, para diagnosticar deficiencias de control de acceso y manejo de errores proponiendo medidas concretas de mitigación.
+                </p>
+            </section>
+
+            <!-- 2. VIDEO DEMOSTRATIVO -->
+            <section class="pr-section">
+                <h3><i class="fas fa-video"></i> 2. Video Demostrativo (Walkthrough en Acción)</h3>
+                <p style="text-align: justify; color: var(--text-muted); margin-bottom: 1.2rem;">
+                    A continuación se presenta el video de demostración técnica (<code>video_demo.mp4</code>) con la ejecución en vivo de la auditoría dentro del entorno virtual aislado:
+                </p>
+                <div class="video-wrapper">
+                    <video controls preload="metadata">
+                        <source src="videos/video_demo.mp4" type="video/mp4">
+                        <source src="reportes/video_demo.mp4" type="video/mp4">
+                        <source src="video_demo.mp4" type="video/mp4">
+                        Tu navegador no soporta la reproducción integrada de video HTML5. Puedes descargar el archivo <code>video_demo.mp4</code> directamente.
+                    </video>
+                    <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 0.8rem; font-style: italic;">
+                        Video 1: Demostración práctica del entorno de laboratorio aislado PR01 (<code>video_demo.mp4</code>).
+                    </p>
+                </div>
+            </section>
+
+            <!-- 3. ARQUITECTURA Y DESARROLLO TÉCNICO -->
+            <section class="pr-section">
+                <h3><i class="fas fa-layer-group"></i> 3. Arquitectura del Laboratorio y Fases de Evaluación</h3>
+
+                <!-- Fase 1 -->
+                <div class="step-box">
+                    <h4>Fase 1. Preparación de Red y Descubrimiento de Activos</h4>
+                    <ul>
+                        <li><strong>Aislamiento Virtual:</strong> Se configuraron tanto el equipo de auditoría (<code>Kali Linux</code>) como la máquina objetivo (<code>Debian 10 / Snakeoil</code>) bajo el mismo adaptador <strong>Red NAT (<code>NatNetwork</code>)</strong> en VirtualBox, garantizando que todo el tráfico permaneciera estrictamente confinado al segmento privado <code>10.0.2.0/24</code> sin comunicación externa.</li>
+                        <li><strong>Descubrimiento en Capa 2 (ARP):</strong> Mediante verificación de resolución de direcciones en la subred local se confirmó la disponibilidad del activo de pruebas en la dirección IP <code>10.0.2.4</code> (dirección física MAC <code>08:00:27:f3:92:bb</code>).</li>
+                    </ul>
+                </div>
+
+                <!-- Fase 2 -->
+                <div class="step-box">
+                    <h4>Fase 2. Inventario de Puertos y Servicios Expuestos</h4>
+                    <p>Se realizó un análisis de superficie de exposición sobre los puertos TCP del equipo de pruebas para catalogar los servicios activos y sus versiones:</p>
+                    <ul>
+                        <li><code>22/TCP</code>: <strong>OpenSSH 7.9p1</strong> (Debian 10) — Servicio de administración remota segura.</li>
+                        <li><code>80/TCP</code>: <strong>Nginx 1.14.2</strong> — Servidor web principal.</li>
+                        <li><code>8080/TCP</code>: <strong>Nginx 1.14.2</strong> — Interfaz <strong>API REST</strong> (<em>Good Tech Inc.'s Snake Oil Project</em>).</li>
+                    </ul>
+                </div>
+
+                <!-- Fase 3 -->
+                <div class="step-box">
+                    <h4>Fase 3. Mapeo de Endpoints y Análisis de Métodos HTTP (RFC 7231)</h4>
+                    <p>Al auditar la superficie de rutas expuestas por la API en el puerto <code>8080/TCP</code> y revisar los códigos de estado HTTP devueltos por cada método, se identificaron cuatro endpoints principales:</p>
+                    <ul>
+                        <li><code>/registration</code> (<code>200 OK</code>): Recibe peticiones <code>POST</code> con carga útil en formato <code>JSON</code> para el registro de nuevas cuentas de usuario.</li>
+                        <li><code>/login</code> (<code>405 Method Not Allowed</code> en <code>GET</code>): Requiere el método <code>POST</code> para validar credenciales y emitir tokens de sesión.</li>
+                        <li><code>/users</code> (<code>200 OK</code> en <code>GET</code>): Expone públicamente el listado de cuentas registradas junto con sus resúmenes criptográficos de contraseña sin solicitar autenticación previa.</li>
+                        <li><code>/secret</code> (<code>405</code> en <code>POST</code> / <code>500 Internal Server Error</code> en <code>GET</code>): Ruta protegida que, al recibir solicitudes sin autorización válida, produce excepciones internas no controladas en lugar de responder adecuadamente con un rechazo de autorización.</li>
+                    </ul>
+                </div>
+
+                <!-- Fase 4 -->
+                <div class="step-box">
+                    <h4>Fase 4. Interacción con API REST y Validación de Tokens JWT</h4>
+                    <ul>
+                        <li><strong>Alta de cuenta de prueba:</strong> Se envió una solicitud <code>POST</code> con cabecera <code>Content-Type: application/json</code> hacia <code>/registration</code> para registrar el usuario de pruebas <code>vane</code> y verificar la estructura de respuesta de la API.</li>
+                        <li><strong>Autenticación y emisión de JWT:</strong> Se validó el flujo de inicio de sesión en <code>/login</code>, comprobando la generación del <code>access_token</code> en formato <em>JSON Web Token</em> (<code>RFC 7519</code>).</li>
+                        <li><strong>Verificación de exposición de cuentas:</strong> Al consultar el recurso <code>/users</code> mediante <code>GET</code> sin token de autorización, se comprobó la exposición indebida de la cuenta local <code>patrick</code> y su cadena hash almacenada.</li>
+                    </ul>
+                </div>
+
+                <!-- Fase 5 -->
+                <div class="step-box">
+                    <h4>Fase 5. Evaluación de Robustez Criptográfica (<code>PBKDF2-SHA256</code>)</h4>
+                    <ul>
+                        <li><strong>Análisis del algoritmo de derivación:</strong> El resumen almacenado (<code>$pbkdf2-sha256$29000$...</code>) implementa <strong>PBKDF2</strong> (<em>Password-Based Key Derivation Function 2</em>) con <strong>29,000 iteraciones</strong> de <code>HMAC-SHA256</code> y sal (<em>salt</em>) criptográfica única por credencial, incrementando de forma considerable el costo computacional de cada verificación.</li>
+                        <li><strong>Resultado de la evaluación de resistencia:</strong> Al medir el rendimiento de verificación en entorno de laboratorio controlado (tasa aproximada de <code>~573 c/s</code> en CPU estándar), se corroboró que el factor de trabajo configurado ofrece una defensa efectiva contra ataques de diccionario genéricos sin aceleración dedicada por hardware, a diferencia de algoritmos obsoletos sin sal como <code>MD5</code> o <code>SHA-1</code>.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 4. MATRIZ DE HALLAZGOS Y MITIGACIÓN -->
+            <section class="pr-section">
+                <h3><i class="fas fa-shield-alt"></i> 4. Resumen de Hallazgos Técnicos, Impacto y Mitigación</h3>
+                <div class="pr-table-wrapper">
+                    <table class="pr-table">
+                        <thead>
+                            <tr>
+                                <th style="width: 8%;">ID</th>
+                                <th style="width: 24%;">Hallazgo Técnico</th>
+                                <th style="width: 14%;">Clasificación</th>
+                                <th style="width: 26%;">Descripción e Impacto (CIA)</th>
+                                <th style="width: 28%;">Recomendación de Mitigación</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>H-01</strong></td>
+                                <td><strong>Control de Acceso Deficiente en <code>/users</code> (BOLA / Broken Authentication)</strong></td>
+                                <td><span class="sev-badge sev-alta">Severidad: Alta</span></td>
+                                <td>El endpoint <code>/users</code> permite listar identificadores de usuario y hashes de contraseñas sin exigir autenticación previa. Impacta directamente la <strong>Confidencialidad</strong> (OWASP API1 / API3:2023).</td>
+                                <td>Exigir validación obligatoria del token <code>JWT</code> y control de acceso basado en roles (RBAC) en <code>/users</code>; filtrar siempre el campo de hash de contraseña en la capa de serialización (DTO) para jamás devolverlo en respuestas JSON.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>H-02</strong></td>
+                                <td><strong>Manejo Inseguro de Excepciones en <code>/secret</code></strong></td>
+                                <td><span class="sev-badge sev-media">Severidad: Media</span></td>
+                                <td>Las peticiones no autorizadas o sin cabecera de autenticación válida provocan errores internos (<code>500 Internal Server Error</code>) en lugar de respuestas controladas, exponiendo comportamiento anómalo del servidor (CWE-209).</td>
+                                <td>Implementar un manejador global de excepciones y middleware de autenticación que responda estrictamente con <code>401 Unauthorized</code> (sin token válido) o <code>403 Forbidden</code> (sin permisos suficientes), evitando códigos <code>500</code> por entradas de cliente.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>H-03</strong></td>
+                                <td><strong>Almacenamiento Criptográfico Robusto (<code>PBKDF2-SHA256</code>)</strong></td>
+                                <td><span class="sev-badge sev-ok">Control Positivo</span></td>
+                                <td>La implementación de <code>PBKDF2-HMAC-SHA256</code> con sal única y <code>29,000</code> iteraciones ralentiza drásticamente intentos de verificación offline en CPU estándar, protegiendo las credenciales incluso tras una fuga de la base de datos.</td>
+                                <td>Mantener el uso de funciones de derivación lentas con sal única y planificar la actualización progresiva hacia <code>Argon2id</code> o al menos <code>600,000</code> iteraciones de <code>PBKDF2-HMAC-SHA256</code> conforme a las recomendaciones vigentes de OWASP Password Storage Cheat Sheet.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 5. CONCLUSIONES Y REFERENCIAS -->
+            <section class="pr-section" style="margin-bottom: 1rem;">
+                <h3><i class="fas fa-check-circle"></i> 5. Conclusiones y Referencias</h3>
+                <div class="step-box">
+                    <p><strong>Conclusión:</strong> La práctica demostró la importancia de aplicar el principio de <strong>Defensa en Profundidad</strong> en el diseño de APIs REST. Aunque el sistema evaluado implementó un esquema sólido de almacenamiento criptográfico de contraseñas (<code>PBKDF2-SHA256</code> con sal y 29,000 rondas), la ausencia de controles de autorización en el endpoint <code>/users</code> y el manejo deficiente de excepciones en <code>/secret</code> evidencian que una sola capa segura no compensa fallas de control de acceso en la interfaz de programación.</p>
+                </div>
+
+                <h4 style="color: var(--accent-purple); margin: 1.5rem 0 0.8rem 0;"><i class="fas fa-bookmark"></i> Referencias Bibliográficas</h4>
+                <ul style="margin-left: 1.5rem; color: var(--text-muted); font-size: 0.9rem; text-align: justify;">
+                    <li style="margin-bottom: 0.5rem;">Fielding, R., &amp; Reschke, J. (2014). <em>Hypertext Transfer Protocol (HTTP/1.1): Semantics and Content (RFC 7231)</em>. Internet Engineering Task Force (IETF). https://datatracker.ietf.org/doc/html/rfc7231</li>
+                    <li style="margin-bottom: 0.5rem;">Jones, M., Bradley, J., &amp; Sakimura, N. (2015). <em>JSON Web Token (JWT) (RFC 7519)</em>. Internet Engineering Task Force (IETF). https://datatracker.ietf.org/doc/html/rfc7519</li>
+                    <li style="margin-bottom: 0.5rem;">National Institute of Standards and Technology [NIST]. (2023). <em>Digital Identity Guidelines: Authentication and Lifecycle Management (NIST SP 800-63B)</em>. U.S. Department of Commerce.</li>
+                    <li>OWASP Foundation. (2023). <em>OWASP API Security Top 10 (2023) &amp; Password Storage Cheat Sheet</em>. https://owasp.org/API-Security/</li>
+                </ul>
+            </section>
+
+            <!-- Botones Inferiores -->
+            <div style="text-align: center; margin-top: 3.5rem; border-top: 1px solid var(--card-border); padding-top: 2.5rem; display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap;">
+                <a href="reportes/GonzalezEspinozaKarlaVanessa-PR01.pdf" class="download-btn" download style="margin: 0;">
+                    <i class="fas fa-file-pdf"></i> Descargar Guía Técnica (PDF)
+                </a>
+                <a href="proyectos.html" class="download-btn" style="margin: 0; background: linear-gradient(45deg, #2b5876, #4e4376);">
+                    <i class="fas fa-route"></i> Volver al Camino de Proyectos
+                </a>
+            </div>
         </div>
     </main>
 
