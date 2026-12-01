@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 03 - Portafolio Vane</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        code {
+            background: rgba(157, 78, 221, 0.18);
+            color: #e0aaff;
+            padding: 0.15rem 0.45rem;
+            border-radius: 5px;
+            font-family: Consolas, Monaco, 'Courier New', monospace;
+            font-size: 0.88em;
+        }
+        pre {
+            background: rgba(0, 0, 0, 0.55);
+            border: 1px solid var(--card-border);
+            border-left: 4px solid var(--accent-purple);
+            border-radius: 8px;
+            padding: 0.85rem 1.15rem;
+            overflow-x: auto;
+            margin: 0.75rem 0;
+            font-size: 0.85rem;
+            line-height: 1.5;
+        }
+        pre code {
+            background: transparent;
+            padding: 0;
+            color: #e0aaff;
+        }
+        .step-box {
+            margin-bottom: 1.75rem;
+            background: rgba(0, 0, 0, 0.3);
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 4px solid var(--primary-purple);
+        }
+        .step-box p {
+            text-align: justify;
+            color: var(--text-muted);
+            margin-bottom: 0.65rem;
+        }
+        .step-box p:last-child {
+            margin-bottom: 0;
+        }
+        .step-box strong {
+            color: var(--text-main);
+        }
+        .fig-container {
+            text-align: center;
+            margin: 1.25rem 0 0.5rem 0;
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        .fig-container figure {
+            max-width: 85%;
+            margin: 0 auto;
+        }
+        .fig-container img {
+            width: 100%;
+            border: 1px solid var(--card-border);
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+        }
+        .fig-container figcaption {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            text-align: center;
+            margin-top: 0.5rem;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-animation">
+        <div id="stars"></div>
+        <div id="stars2"></div>
+        <div id="stars3"></div>
+    </div>
+
+    <header class="header header-secondary">
+        <div class="header-container">
+            <div class="branding">
+                <h1>Karla Vanessa Gonzalez Espinoza <span>("Vane")</span></h1>
+                <h2>CNO IV - Seguridad Informática</h2>
+                <div class="academic-info">
+                    <p><i class="fas fa-university"></i> Universidad Politécnica de San Luis Potosí</p>
+                    <p><i class="fas fa-calendar-alt"></i> Periodo Otoño 2026 | 7mo Semestre</p>
+                </div>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="indice-portafolio.html">Índice-Portafolio</a></li>
+                    <li><a href="actividades.html" class="active">Actividades</a></li>
+                    <li><a href="road-to-hall-of-fame.html">Road to Hall of Fame</a></li>
+                    <li><a href="proyectos.html">Proyectos</a></li>
+                    <li><a href="index.html#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content" style="max-width: 920px; margin-top: 150px;">
+        <div style="margin-bottom: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="actividades.html" class="download-btn" style="margin: 0; padding: 0.6rem 1.3rem; font-size: 0.9rem;">
+                <i class="fas fa-arrow-left"></i> Volver a Actividades
+            </a>
+            <a href="indice-portafolio.html" class="download-btn" style="margin: 0; padding: 0.6rem 1.3rem; font-size: 0.9rem; background: linear-gradient(45deg, #2b5876, #4e4376);">
+                <i class="fas fa-list-check"></i> Volver al Índice
+            </a>
+        </div>
+
+        <div class="card reveal" style="padding: 3rem;">
+            <h2 style="color: var(--light-purple); font-size: 2rem; margin-bottom: 1rem; border-bottom: 1px solid var(--card-border); padding-bottom: 1rem;">
+                Actividad 03: No presiones Esc... todavía
+            </h2>
+
+            <!-- OBJETIVO GENERAL -->
+            <div style="margin-bottom: 3rem;">
+                <h3 style="color: var(--accent-purple); font-size: 1.35rem; margin-bottom: 1rem; border-bottom: 1px dashed var(--card-border); padding-bottom: 0.5rem;">
+                    <i class="fas fa-bullseye"></i> Objetivo General
+                </h3>
+                <p style="text-align: justify; color: var(--text-muted);">
+                    Implementar y documentar, dentro de un entorno de laboratorio controlado y aislado, el funcionamiento técnico de la captura de eventos de entrada mediante <em>event hooks</em> y <em>callbacks</em>, incorporando persistencia local, asociación temporal precisa y transmisión de telemetría hacia una máquina receptora en Kali Linux, con el propósito de comprender sus implicaciones y medidas de mitigación en ciberseguridad.
+                </p>
+            </div>
+
+            <!-- FUNDAMENTOS TEÓRICOS -->
+            <div style="margin-bottom: 3rem;">
+                <h3 style="color: var(--accent-purple); font-size: 1.35rem; margin-bottom: 1rem; border-bottom: 1px dashed var(--card-border); padding-bottom: 0.5rem;">
+                    <i class="fas fa-book"></i> Fundamentos Teóricos
+                </h3>
+                <ul style="margin-left: 1.5rem; color: var(--text-muted); text-align: justify;">
+                    <li style="margin-bottom: 0.6rem;"><strong>Event Hook (Gancho de Eventos):</strong> Mecanismo a nivel de sistema operativo o librería que intercepta mensajes o interrupciones de dispositivos de entrada (como pulsaciones de teclado) antes o durante su procesamiento por las aplicaciones activas. En Python, la clase <code>Listener</code> de la librería <code>pynput.keyboard</code> actúa como el hook encargado de escuchar los eventos del teclado.</li>
+                    <li style="margin-bottom: 0.6rem;"><strong>Callback (Función de Retrollamada):</strong> Función definida por el programador (<code>on_press</code> y <code>on_release</code>) que se pasa como argumento al <code>Listener</code> y se ejecuta automáticamente cada vez que el hook detecta una acción (presionar o soltar una tecla).</li>
+                    <li><strong>Condición de Parada Controlada (<code>Key.esc</code>):</strong> Para garantizar un entorno seguro y controlado, el callback <code>on_release</code> evalúa si la tecla liberada corresponde a <code>Key.esc</code>. Al cumplirse esta condición, retorna <code>False</code>, deteniendo inmediatamente el hilo de ejecución del <code>Listener</code> sin dejar procesos residentes en el sistema.</li>
+                </ul>
+            </div>
+
+            <!-- ARQUITECTURA DEL LABORATORIO -->
+            <div style="margin-bottom: 3rem;">
+                <h3 style="color: var(--accent-purple); font-size: 1.35rem; margin-bottom: 1rem; border-bottom: 1px dashed var(--card-border); padding-bottom: 0.5rem;">
+                    <i class="fas fa-network-wired"></i> Arquitectura del Laboratorio
+                </h3>
+                <p style="text-align: justify; color: var(--text-muted); margin-bottom: 0.8rem;">
+                    Para realizar las pruebas de telemetría sin afectar redes externas, se configuró una topología local entre el sistema anfitrión y una máquina virtual:
+                </p>
+                <ul style="margin-left: 1.5rem; color: var(--text-muted); text-align: justify;">
+                    <li style="margin-bottom: 0.5rem;"><strong>Nodo Emisor (Host de Pruebas):</strong> Sistema operativo Windows encargado de ejecutar el script en Python (<code>spyware.py</code>) y almacenar localmente el registro de eventos.</li>
+                    <li><strong>Nodo Receptor (Servidor de Telemetría):</strong> Máquina virtual con Kali Linux configurada en modo de red <strong>Adaptador Puente (<em>Bridged Adapter</em>)</strong> con dirección IP local <code>192.168.1.144</code>, encargada de recibir el archivo de registros mediante protocolo seguro (<code>SSH/SCP</code>).</li>
+                </ul>
+            </div>
+
+            <!-- EVIDENCIAS -->
+            <div style="margin-bottom: 3rem;">
+                <h3 style="color: var(--accent-purple); font-size: 1.35rem; margin-bottom: 1.5rem; border-bottom: 1px dashed var(--card-border); padding-bottom: 0.5rem;">
+                    <i class="fas fa-laptop-code"></i> Evidencias y Procedimiento Técnico
+                </h3>
+
+                <!-- Paso 1 -->
+                <div class="step-box">
+                    <p><strong>Paso 1: Configuración de Red y Verificación de Conectividad</strong></p>
+                    <p>Inicialmente, la máquina virtual de Kali Linux se encontraba en modo NAT (<code>10.0.2.3</code>), lo cual aislaba la comunicación directa desde el anfitrión. Se modificó el adaptador de red a <strong>Adaptador Puente</strong>, obteniendo la dirección IP <code>192.168.1.144</code>. Posteriormente, se comprobó la conectividad mediante una prueba de <code>ping</code> desde Windows hacia Kali Linux, obteniendo <code>0% de paquetes perdidos (TTL=64)</code>.</p>
+                    <div class="fig-container">
+                        <figure>
+                            <img src="img/figura3.1.png" alt="Figura 1: Ping entre las dos máquinas" onerror="this.style.display='none';">
+                            <figcaption>Figura 1: Ping entre las dos máquinas.</figcaption>
+                        </figure>
+                    </div>
+                    <div class="fig-container">
+                        <figure>
+                            <img src="img/figura3.2.png" alt="Figura 2: Dirección IP de la máquina receptora" onerror="this.style.display='none';">
+                            <figcaption>Figura 2: Dirección IP de la máquina receptora.</figcaption>
+                        </figure>
+                    </div>
+                </div>
+
+                <!-- Paso 2 -->
+                <div class="step-box">
+                    <p><strong>Paso 2: Implementación de Persistencia y Asociación Temporal</strong></p>
+                    <p>A partir del código base visto en clase, se integraron las librerías <code>datetime</code> y el manejo de archivos nativo de Python para cumplir con los dos primeros requerimientos técnicos:</p>
+                    <ol style="margin-left: 1.5rem; color: var(--text-muted); text-align: justify; margin-bottom: 1rem;">
+                        <li style="margin-bottom: 0.5rem;"><strong>Persistencia del registro:</strong> Apertura del archivo <code>registro_teclas.txt</code> en modo de adición (<code>"a"</code>) con codificación <code>UTF-8</code>, asegurando que cada evento se guarde en disco durante la ejecución sin configurar arranque automático en el sistema.</li>
+                        <li><strong>Asociación temporal:</strong> Uso de <code>datetime.now().strftime("%Y-%m-%d %H:%M:%S.%f")[:-3]</code> junto con un contador incremental (<code>evento_001</code>, <code>evento_002</code>, etc.) para registrar el momento exacto con milisegundos, el orden secuencial y el intervalo de tiempo transcurrido entre cada pulsación (<code>PRESS</code>) y liberación (<code>RELEASE</code>).</li>
+                    </ol>
+                    <div class="fig-container">
+                        <figure>
+                            <img src="img/figura3.3.png" alt="Figura 3: Configuración del script" onerror="this.style.display='none';">
+                            <figcaption>Figura 3: Configuración del script.</figcaption>
+                        </figure>
+                    </div>
+                </div>
+
+                <!-- Paso 3 -->
+                <div class="step-box">
+                    <p><strong>Paso 3: Ejecución Controlada y Análisis de Resultados Locales</strong></p>
+                    <p>Se instaló la dependencia <code>pynput</code> en el entorno de Windows y se ejecutó el programa (<code>python spyware.py</code>). Durante la prueba se ingresaron teclas especiales (<code>Key.shift</code>, <code>Key.caps_lock</code>) y caracteres alfanuméricos (<code>'h'</code>, <code>'o'</code>, <code>'l'</code>, <code>'a'</code>), finalizando la sesión al presionar <code>Key.esc</code>.</p>
+                    <div class="fig-container">
+                        <figure>
+                            <img src="img/figura3.4.png" alt="Figura 4: Registros capturados en el txt" onerror="this.style.display='none';">
+                            <figcaption>Figura 4: Registros capturados en el txt.</figcaption>
+                        </figure>
+                    </div>
+                    <div class="fig-container">
+                        <figure>
+                            <img src="img/figura3.5.png" alt="Figura 5: Contenido del archivo txt" onerror="this.style.display='none';">
+                            <figcaption>Figura 5: Contenido del archivo txt.</figcaption>
+                        </figure>
+                    </div>
+                </div>
+
+                <!-- Paso 4 -->
+                <div class="step-box">
+                    <p><strong>Paso 4: Transmisión de Telemetría a Kali Linux</strong></p>
+                    <p>Para completar el tercer requerimiento de la actividad, se habilitó el servicio SSH en la máquina receptora de Kali Linux (<code>sudo systemctl start ssh</code>) y se transfirió el archivo de registros desde el nodo emisor mediante el protocolo de copia segura <code>SCP</code>:</p>
+                    <pre><code>scp registro_teclas.txt kali@192.168.1.144:/home/kali/Desktop/</code></pre>
+                    <p>Finalmente, se verificó en la terminal de Kali Linux (<code>cat ~/Desktop/registro_teclas.txt</code>) que la información recibida conservara su integridad y estructura temporal intacta.</p>
+                    <div class="fig-container">
+                        <figure>
+                            <img src="img/figura3.6.png" alt="Figura 6: Transferencia de archivos" onerror="this.style.display='none';">
+                            <figcaption>Figura 6: Transferencia de archivos.</figcaption>
+                        </figure>
+                    </div>
+                    <div class="fig-container">
+                        <figure>
+                            <img src="img/figura3.7.png" alt="Figura 7: Recepción de archivos" onerror="this.style.display='none';">
+                            <figcaption>Figura 7: Recepción de archivos.</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+
+            <!-- IMPLICACIONES Y MITIGACIÓN -->
+            <div style="margin-bottom: 3rem;">
+                <h3 style="color: var(--accent-purple); font-size: 1.35rem; margin-bottom: 1rem; border-bottom: 1px dashed var(--card-border); padding-bottom: 0.5rem;">
+                    <i class="fas fa-shield-alt"></i> Implicaciones y Mitigación
+                </h3>
+
+                <div class="step-box">
+                    <p><strong>Riesgos Asociados:</strong></p>
+                    <ul style="margin-left: 1.5rem; color: var(--text-muted); text-align: justify; margin-bottom: 1rem;">
+                        <li style="margin-bottom: 0.5rem;"><strong>Compromiso de Confidencialidad:</strong> Las técnicas de captura de entrada (<em>keylogging</em>) permiten interceptar credenciales, tokens de sesión y datos sensibles antes de que sean cifrados por aplicaciones o protocolos de red como HTTPS.</li>
+                        <li><strong>Análisis de Comportamiento (<em>Keystroke Dynamics</em>):</strong> La asociación temporal con precisión de milisegundos permite perfilar patrones biométricos de escritura de un usuario.</li>
+                    </ul>
+
+                    <p><strong>Controles Defensivos y Mitigación:</strong></p>
+                    <ol style="margin-left: 1.5rem; color: var(--text-muted); text-align: justify;">
+                        <li style="margin-bottom: 0.5rem;"><strong>Detección en Endpoints (EDR / Antivirus):</strong> Monitoreo de llamadas sospechosas a APIs del sistema operativo (como <code>SetWindowsHookEx</code> en Windows) y detección heurística de procesos no firmados que registran eventos globales de teclado.</li>
+                        <li style="margin-bottom: 0.5rem;"><strong>Autenticación Multifactor (MFA / Passkeys):</strong> El uso de llaves criptográficas o segundos factores de autenticación invalida la utilidad de capturar únicamente contraseñas estáticas.</li>
+                        <li><strong>Principio de Mínimo Privilegio y Control de Aplicaciones:</strong> Restringir la ejecución de scripts o binarios no autorizados mediante políticas de <em>Application Whitelisting</em> (<code>AppLocker</code>) y mantener entornos aislados para tareas críticas.</li>
+                    </ol>
+                </div>
+            </div>
+
+            <!-- CONCLUSIÓN -->
+            <div style="margin-bottom: 3rem;">
+                <h3 style="color: var(--accent-purple); font-size: 1.35rem; margin-bottom: 1rem; border-bottom: 1px dashed var(--card-border); padding-bottom: 0.5rem;">
+                    <i class="fas fa-check-circle"></i> Conclusión
+                </h3>
+                <p style="text-align: justify; color: var(--text-muted);">
+                    A través de esta práctica se comprendió el funcionamiento interno de los <em>event hooks</em> y <em>callbacks</em> aplicados a la captura de eventos de teclado en un entorno controlado. La incorporación de persistencia local y marcas de tiempo con precisión de milisegundos demostró cómo se estructuran los registros de telemetría para reconstruir secuencias exactas de actividad, reforzando la importancia de implementar controles defensivos como monitoreo EDR, cifrado de extremo a extremo y autenticación multifactor para proteger la integridad de los sistemas de información.
+                </p>
+            </div>
+
+            <div style="text-align: center; margin-top: 4rem; border-top: 1px solid var(--card-border); padding-top: 3rem;">
+                <h4 style="color: var(--light-purple); margin-bottom: 1.5rem;">Reporte Oficial</h4>
+                <a href="reportes/GonzalezEspinozaKarlaVanessa-ACT03.pdf" class="download-btn" download>
+                    <i class="fas fa-file-pdf"></i> Descargar Reporte (PDF)
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Karla Vanessa Gonzalez Espinoza ("Vane")</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

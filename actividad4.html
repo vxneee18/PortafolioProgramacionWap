@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 04 - Portafolio Vane</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        code {
+            background: rgba(157, 78, 221, 0.18);
+            color: #e0aaff;
+            padding: 0.15rem 0.45rem;
+            border-radius: 5px;
+            font-family: Consolas, Monaco, 'Courier New', monospace;
+            font-size: 0.88em;
+        }
+        .step-box {
+            margin-bottom: 1.75rem;
+            background: rgba(0, 0, 0, 0.3);
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 4px solid var(--primary-purple);
+        }
+        .step-box p {
+            text-align: justify;
+            color: var(--text-muted);
+            margin-bottom: 0.65rem;
+        }
+        .step-box p:last-child {
+            margin-bottom: 0;
+        }
+        .step-box strong {
+            color: var(--text-main);
+        }
+        .fig-container {
+            text-align: center;
+            margin: 1.25rem 0 0.5rem 0;
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        .fig-container figure {
+            max-width: 85%;
+            margin: 0 auto;
+        }
+        .fig-container img {
+            width: 100%;
+            border: 1px solid var(--card-border);
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+        }
+        .fig-container figcaption {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            text-align: center;
+            margin-top: 0.5rem;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-animation">
+        <div id="stars"></div>
+        <div id="stars2"></div>
+        <div id="stars3"></div>
+    </div>
+
+    <header class="header header-secondary">
+        <div class="header-container">
+            <div class="branding">
+                <h1>Karla Vanessa Gonzalez Espinoza <span>("Vane")</span></h1>
+                <h2>CNO IV - Seguridad Informática</h2>
+                <div class="academic-info">
+                    <p><i class="fas fa-university"></i> Universidad Politécnica de San Luis Potosí</p>
+                    <p><i class="fas fa-calendar-alt"></i> Periodo Otoño 2026 | 7mo Semestre</p>
+                </div>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="indice-portafolio.html">Índice-Portafolio</a></li>
+                    <li><a href="actividades.html" class="active">Actividades</a></li>
+                    <li><a href="road-to-hall-of-fame.html">Road to Hall of Fame</a></li>
+                    <li><a href="proyectos.html">Proyectos</a></li>
+                    <li><a href="index.html#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content" style="max-width: 920px; margin-top: 150px;">
+        <div style="margin-bottom: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="actividades.html" class="download-btn" style="margin: 0; padding: 0.6rem 1.3rem; font-size: 0.9rem;">
+                <i class="fas fa-arrow-left"></i> Volver a Actividades
+            </a>
+            <a href="indice-portafolio.html" class="download-btn" style="margin: 0; padding: 0.6rem 1.3rem; font-size: 0.9rem; background: linear-gradient(45deg, #2b5876, #4e4376);">
+                <i class="fas fa-list-check"></i> Volver al Índice
+            </a>
+        </div>
+
+        <div class="card reveal" style="padding: 3rem;">
+            <h2 style="color: var(--light-purple); font-size: 2rem; margin-bottom: 1rem; border-bottom: 1px solid var(--card-border); padding-bottom: 1rem;">
+                Actividad 04: Una Página Demasiado Convincente
+            </h2>
+
+            <!-- OBJETIVOS -->
+            <div style="margin-bottom: 3rem;">
+                <h3 style="color: var(--accent-purple); font-size: 1.35rem; margin-bottom: 1rem; border-bottom: 1px dashed var(--card-border); padding-bottom: 0.5rem;">
+                    <i class="fas fa-bullseye"></i> Objetivos
+                </h3>
+                <p style="text-align: justify; color: var(--text-muted); margin-bottom: 1rem;">
+                    <strong>Objetivo General:</strong> Implementar y analizar, en un entorno de laboratorio controlado y aislado, una simulación de ingeniería social utilizando una página web ficticia para comprender el funcionamiento técnico de la transmisión de datos mediante formularios web y reconocer los indicadores visuales y técnicos que permiten identificar un intento de <em>phishing</em>.
+                </p>
+                <p style="color: var(--text-main); font-weight: 600; margin-bottom: 0.5rem;">Objetivos Específicos:</p>
+                <ul style="margin-left: 1.5rem; color: var(--text-muted); text-align: justify;">
+                    <li style="margin-bottom: 0.4rem;">Configurar un escenario controlado de ingeniería social en un entorno local aislado.</li>
+                    <li style="margin-bottom: 0.4rem;">Implementar una página web ficticia de autenticación mediante importación personalizada.</li>
+                    <li style="margin-bottom: 0.4rem;">Analizar el proceso mediante el cual la información introducida en un formulario web es transmitida mediante peticiones <code>HTTP POST</code> y registrada por un servidor.</li>
+                    <li style="margin-bottom: 0.4rem;">Identificar indicadores técnicos y visuales que permitan detectar una página potencialmente fraudulenta.</li>
+                    <li>Proponer controles de seguridad preventivos y correctivos orientados a mitigar el impacto de ataques de <em>phishing</em>.</li>
+                </ul>
+            </div>
+
+            <!-- DESCRIPCIÓN DEL ESCENARIO -->
+            <div style="margin-bottom: 3rem;">
+                <h3 style="color: var(--accent-purple); font-size: 1.35rem; margin-bottom: 1rem; border-bottom: 1px dashed var(--card-border); padding-bottom: 0.5rem;">
+                    <i class="fas fa-project-diagram"></i> Descripción del Escenario
+                </h3>
+                <div class="step-box">
+                    <p><strong>Contexto del Incidente Simulado:</strong></p>
+                    <p>El área de seguridad informática de una organización recibe reportes de empleados que recibieron un mensaje relacionado con una supuesta actualización de credenciales debido a la expiración de su sesión. El enlace dirige a un portal web aparentemente institucional que solicita usuario y contraseña bajo un mensaje de urgencia (<em>"Su sesión ha expirado. Inicie sesión nuevamente para continuar."</em>), aunque en realidad no pertenece a la infraestructura legítima de la organización.</p>
+                </div>
+                <div class="step-box">
+                    <p><strong>Fundamento Conceptual — ¿Qué es un <em>Credential Harvester</em> y cuál es su función dentro de una campaña de phishing?</strong></p>
+                    <p>Un <em>Credential Harvester</em> (recolector de credenciales) es un mecanismo o módulo de simulación utilizado en auditorías de seguridad y campañas de concienciación para alojar una interfaz web que imita un portal de inicio de sesión. Su función técnica consiste en levantar un servidor web que intercepta y registra los parámetros enviados por el navegador a través de los campos de entrada (<code>&lt;input&gt;</code>) de un formulario HTML cuando el usuario envía sus datos, permitiendo evaluar la susceptibilidad ante engaños de ingeniería social y analizar la exposición de información en tránsito.</p>
+                </div>
+            </div>
+
+            <!-- CONFIGURACIÓN DEL LABORATORIO -->
+            <div style="margin-bottom: 3rem;">
+                <h3 style="color: var(--accent-purple); font-size: 1.35rem; margin-bottom: 1rem; border-bottom: 1px dashed var(--card-border); padding-bottom: 0.5rem;">
+                    <i class="fas fa-cogs"></i> Configuración del Laboratorio
+                </h3>
+                <p style="text-align: justify; color: var(--text-muted); margin-bottom: 0.8rem;">
+                    Para garantizar el cumplimiento de las normas de seguridad (sin afectar dominios reales, sin publicar servicios hacia Internet y sin utilizar credenciales reales), el entorno se configuró de la siguiente manera:
+                </p>
+                <ul style="margin-left: 1.5rem; color: var(--text-muted); text-align: justify; margin-bottom: 1.5rem;">
+                    <li style="margin-bottom: 0.5rem;"><strong>Sistema Operativo de Laboratorio:</strong> Máquina virtual con Kali Linux.</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>Configuración de Red:</strong> Adaptador de red en <strong>Modo Puente (<em>Bridged Adapter</em>)</strong> dentro de la red local aislada, con dirección IP asignada <code>192.168.1.144</code>.</li>
+                    <li style="margin-bottom: 0.5rem;"><strong>Herramienta de Simulación:</strong> <code>Social-Engineer Toolkit (SET) v8.0.3</code> en modo de importación personalizada (<em>Custom Import</em>).</li>
+                    <li><strong>Interfaz Web Ficticia:</strong> Archivo <code>index.html</code> diseñado exclusivamente para la práctica, alojado localmente en <code>/home/kali/Desktop/lab04</code>, conteniendo título ficticio (<em>Sistema Académico Intranet</em>), alerta de expiración de sesión y un formulario HTML con envío mediante método <code>POST</code>.</li>
+                </ul>
+
+                <div class="step-box">
+                    <div class="fig-container">
+                        <figure>
+                            <img src="img/figura4.1.png" alt="Figura 1: Creación de la página web" onerror="this.style.display='none';">
+                            <figcaption>Figura 1: Creación de la página web.</figcaption>
+                        </figure>
+                    </div>
+                    <div class="fig-container">
+                        <figure>
+                            <img src="img/figura4.2.png" alt="Figura 2: Contenido de la página web" onerror="this.style.display='none';">
+                            <figcaption>Figura 2: Contenido de la página web (<code>index.html</code>).</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+
+            <!-- EVIDENCIAS -->
+            <div style="margin-bottom: 3rem;">
+                <h3 style="color: var(--accent-purple); font-size: 1.35rem; margin-bottom: 1.5rem; border-bottom: 1px dashed var(--card-border); padding-bottom: 0.5rem;">
+                    <i class="fas fa-laptop-code"></i> Evidencias y Procedimiento
+                </h3>
+
+                <!-- Paso 1 -->
+                <div class="step-box">
+                    <p><strong>Paso 1: Inicialización de SET y Selección del Módulo</strong></p>
+                    <p>Se inició la consola de <code>Social-Engineer Toolkit</code> en Kali Linux, aceptando los términos de uso exclusivo para entornos autorizados y seleccionando la ruta de vectores web (<em>Website Attack Vectors</em> &rarr; <em>Credential Harvester Attack Method</em>) mediante importación de plantilla propia (<em>Custom Import</em>).</p>
+                    <div class="fig-container">
+                        <figure>
+                            <img src="img/figura4.3.png" alt="Figura 3: Menú de selección de módulo" onerror="this.style.display='none';">
+                            <figcaption>Figura 3: Menú de selección de módulo en SET.</figcaption>
+                        </figure>
+                    </div>
+                </div>
+
+                <!-- Paso 2 y Paso 3 -->
+                <div class="step-box">
+                    <p><strong>Paso 2: Carga de la Página Ficticia y Despliegue Local</strong></p>
+                    <p>Se indicó la dirección IP local de recepción (<code>192.168.1.144</code>) y la ruta del directorio <code>/home/kali/Desktop/lab04</code>, levantando el servicio de escucha en el puerto <code>80/TCP</code>.</p>
+
+                    <p style="margin-top: 1rem;"><strong>Paso 3: Simulación en el Navegador y Captura de Datos de Prueba</strong></p>
+                    <p>Al acceder desde el navegador web local a <code>http://192.168.1.144</code>, se visualizó el portal ficticio con el mensaje preventivo de expiración de sesión. Se ingresaron datos sintéticos de prueba (usuario: <code>alumno_prueba</code> y password: <code>PruebaLab2026</code>). En la consola de escucha se registró la petición <code>GET / HTTP/1.1 200</code> seguida de la recepción de los parámetros enviados por el formulario.</p>
+
+                    <div class="fig-container">
+                        <figure>
+                            <img src="img/figura4.4.png" alt="Figura 4: Portal de inicio de la página web" onerror="this.style.display='none';">
+                            <figcaption>Figura 4: Portal de inicio de la página web ficticia.</figcaption>
+                        </figure>
+                    </div>
+                    <div class="fig-container">
+                        <figure>
+                            <img src="img/figura4.5.png" alt="Figura 5: Parámetros interceptados" onerror="this.style.display='none';">
+                            <figcaption>Figura 5: Parámetros de prueba interceptados en consola.</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+
+            <!-- IMPLICACIONES -->
+            <div style="margin-bottom: 3rem;">
+                <h3 style="color: var(--accent-purple); font-size: 1.35rem; margin-bottom: 1rem; border-bottom: 1px dashed var(--card-border); padding-bottom: 0.5rem;">
+                    <i class="fas fa-exchange-alt"></i> Implicaciones Técnicas e Indicadores de Detección
+                </h3>
+                <div class="step-box">
+                    <p>El proceso técnico mediante el cual la información viaja desde el navegador hacia el servidor sigue cuatro etapas dentro del modelo cliente-servidor HTTP:</p>
+                    <ol style="margin-left: 1.5rem; color: var(--text-muted); text-align: justify; margin-bottom: 1rem;">
+                        <li style="margin-bottom: 0.5rem;"><strong>Solicitud Inicial (<code>HTTP GET</code>):</strong> El navegador del usuario realiza una petición <code>GET / HTTP/1.1</code> hacia la dirección <code>192.168.1.144</code> en el puerto <code>80</code>. El servidor responde con código de estado <code>200 OK</code> y entrega el documento <code>index.html</code>.</li>
+                        <li style="margin-bottom: 0.5rem;"><strong>Renderizado e Interacción:</strong> El navegador interpreta el código HTML/CSS y muestra el formulario <code>&lt;form action="/" method="POST"&gt;</code>. El usuario introduce texto en los campos identificados mediante los atributos <code>name="usuario"</code> y <code>name="password"</code>.</li>
+                        <li style="margin-bottom: 0.5rem;"><strong>Envío del Formulario (<code>HTTP POST</code>):</strong> Al presionar el botón <em>Ingresar</em>, el navegador empaqueta los valores ingresados en el cuerpo (<em>body</em>) de una petición <code>HTTP POST</code> en formato <code>application/x-www-form-urlencoded</code> (<code>usuario=alumno_prueba&amp;password=PruebaLab2026</code>) y los transmite en texto plano sobre HTTP hacia el servidor de destino.</li>
+                        <li><strong>Recepción y Redirección:</strong> El servidor web procesa el cuerpo de la petición <code>POST</code>, extrae los pares clave-valor asociados a los nombres de los campos del formulario y los registra en consola antes de intentar redirigir al cliente hacia la URL configurada.</li>
+                    </ol>
+
+                    <p><strong>Indicadores Visuales y Técnicos de Detección:</strong></p>
+                    <ul style="margin-left: 1.5rem; color: var(--text-muted); text-align: justify;">
+                        <li style="margin-bottom: 0.4rem;"><strong>Ausencia de cifrado TLS/HTTPS:</strong> El navegador muestra la advertencia <em>"No es seguro"</em> (<code>http://</code>), indicando que los datos viajan sin cifrado de transporte.</li>
+                        <li style="margin-bottom: 0.4rem;"><strong>Inconsistencia en la URL:</strong> La barra de direcciones muestra una dirección IP directa (<code>192.168.1.144</code>) en lugar de un dominio institucional legítimo y verificable.</li>
+                        <li><strong>Ingeniería Social por Urgencia:</strong> Uso de mensajes alarmantes (<em>"Su sesión ha expirado"</em>) diseñados para inducir una respuesta rápida sin verificar la autenticidad del sitio.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- CONTROLES DE SEGURIDAD -->
+            <div style="margin-bottom: 3rem;">
+                <h3 style="color: var(--accent-purple); font-size: 1.35rem; margin-bottom: 1rem; border-bottom: 1px dashed var(--card-border); padding-bottom: 0.5rem;">
+                    <i class="fas fa-shield-alt"></i> Controles de Seguridad
+                </h3>
+                <div class="step-box">
+                    <p>Para prevenir y reducir el impacto de campañas de <em>phishing</em> y recolección de credenciales en una organización, se proponen los siguientes controles en capas:</p>
+                    <ol style="margin-left: 1.5rem; color: var(--text-muted); text-align: justify;">
+                        <li style="margin-bottom: 0.6rem;"><strong>Autenticación Multifactor Resistente a Phishing (<code>MFA / FIDO2 / Passkeys</code>):</strong> Implementar llaves criptográficas o estándares <code>WebAuthn</code> vinculados criptográficamente al dominio legítimo; aunque un usuario introduzca su contraseña en un sitio falso, el segundo factor no se validará en un dominio distinto.</li>
+                        <li style="margin-bottom: 0.6rem;"><strong>Protección y Autenticación de Correo Electrónico:</strong> Configurar registros DNS <code>SPF</code>, <code>DKIM</code> y <code>DMARC</code> con política de rechazo (<code>p=reject</code>) para bloquear correos suplantados antes de que lleguen a la bandeja de entrada.</li>
+                        <li style="margin-bottom: 0.6rem;"><strong>Filtrado Web y Seguridad DNS:</strong> Utilizar soluciones de filtrado DNS y proxies seguros que bloqueen el acceso a direcciones IP directas no catalogadas o dominios recién registrados.</li>
+                        <li style="margin-bottom: 0.6rem;"><strong>Cifrado Estricto y HSTS:</strong> Exigir <code>HTTPS</code> en todos los portales institucionales mediante políticas <em>HTTP Strict Transport Security</em> (<code>HSTS</code>) y capacitar a los usuarios para no ingresar credenciales en sitios sin certificado válido.</li>
+                        <li><strong>Concienciación y Simulaciones Periódicas:</strong> Realizar programas continuos de formación para que el personal identifique señales de urgencia artificial, revise siempre la URL real y reporte correos sospechosos al equipo de respuesta a incidentes (<code>CSIRT</code>).</li>
+                    </ol>
+                </div>
+            </div>
+
+            <!-- CONCLUSIÓN -->
+            <div style="margin-bottom: 3rem;">
+                <h3 style="color: var(--accent-purple); font-size: 1.35rem; margin-bottom: 1rem; border-bottom: 1px dashed var(--card-border); padding-bottom: 0.5rem;">
+                    <i class="fas fa-check-circle"></i> Conclusión
+                </h3>
+                <p style="text-align: justify; color: var(--text-muted);">
+                    La realización de esta práctica permitió comprender de manera controlada cómo operan los vectores de ingeniería social basados en formularios web y de qué forma el protocolo HTTP transmite los datos ingresados por un usuario hacia un servidor receptor. Analizar el flujo de peticiones <code>GET</code> y <code>POST</code>, junto con la ausencia de certificados digitales y el uso de direcciones IP en lugar de dominios legítimos, demuestra que la combinación de controles técnicos (como MFA basado en <code>FIDO2</code>, <code>DMARC</code> y filtrado web) con la concienciación constante de los usuarios constituye la defensa más efectiva contra el robo de credenciales.
+                </p>
+            </div>
+
+            <!-- REFERENCIAS -->
+            <div style="margin-bottom: 3rem;">
+                <h4 style="color: var(--accent-purple); margin-bottom: 1rem;"><i class="fas fa-bookmark"></i> Referencias</h4>
+                <ul style="margin-left: 1.5rem; color: var(--text-muted); font-size: 0.9rem; text-align: justify;">
+                    <li style="margin-bottom: 0.5rem;">Kennedy, D., O'Gorman, J., Kearns, D., &amp; Aharoni, M. (2011). <em>Metasploit: The Penetration Tester's Guide (Social-Engineer Toolkit)</em>. No Starch Press.</li>
+                    <li style="margin-bottom: 0.5rem;">OWASP Foundation. (2024). <em>OWASP Top 10: A07:2021 – Identification and Authentication Failures</em>. https://owasp.org/Top10/</li>
+                    <li style="margin-bottom: 0.5rem;">National Institute of Standards and Technology (NIST). (2023). <em>Digital Identity Guidelines: Authentication and Lifecycle Management (SP 800-63B)</em>. U.S. Department of Commerce.</li>
+                    <li>Mozilla Developer Network (MDN). (2025). <em>Sending form data - HTTP POST requests</em>. https://developer.mozilla.org/</li>
+                </ul>
+            </div>
+
+            <div style="text-align: center; margin-top: 4rem; border-top: 1px solid var(--card-border); padding-top: 3rem;">
+                <h4 style="color: var(--light-purple); margin-bottom: 1.5rem;">Reporte Oficial</h4>
+                <a href="reportes/GonzalezEspinozaKarlaVanessa-ACT04.pdf" class="download-btn" download>
+                    <i class="fas fa-file-pdf"></i> Descargar Reporte (PDF)
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Karla Vanessa Gonzalez Espinoza ("Vane")</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

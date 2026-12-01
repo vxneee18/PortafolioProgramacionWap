@@ -21,9 +21,9 @@
             border: 1px solid var(--card-border);
             border-left: 4px solid var(--accent-purple);
             border-radius: 8px;
-            padding: 1rem 1.25rem;
+            padding: 0.85rem 1.15rem;
             overflow-x: auto;
-            margin: 0.75rem 0;
+            margin: 0.65rem 0;
         }
         pre code {
             background: transparent;
@@ -48,6 +48,14 @@
             font-size: 0.94rem;
             margin-bottom: 0.4rem;
         }
+        .cmd-img {
+            width: 100%;
+            max-width: 720px;
+            border: 1px solid var(--card-border);
+            border-radius: 6px;
+            margin-top: 0.6rem;
+            display: block;
+        }
     </style>
 </head>
 <body>
@@ -70,10 +78,10 @@
             <nav class="nav-menu">
                 <ul>
                     <li><a href="index.html">Inicio</a></li>
+                    <li><a href="indice-portafolio.html">Índice-Portafolio</a></li>
                     <li><a href="actividades.html" class="active">Actividades</a></li>
                     <li><a href="road-to-hall-of-fame.html">Road to Hall of Fame</a></li>
                     <li><a href="proyectos.html">Proyectos</a></li>
-                    <li><a href="certificaciones.html">Certificaciones</a></li>
                     <li><a href="index.html#contacto">Contacto</a></li>
                 </ul>
             </nav>
@@ -81,9 +89,12 @@
     </header>
 
     <main class="main-content" style="max-width: 900px; margin-top: 150px;">
-        <div style="margin-bottom: 2rem;">
-            <a href="actividades.html" style="color: var(--accent-purple); text-decoration: none;">
+        <div style="margin-bottom: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="actividades.html" class="download-btn" style="margin: 0; padding: 0.6rem 1.3rem; font-size: 0.9rem;">
                 <i class="fas fa-arrow-left"></i> Volver a Actividades
+            </a>
+            <a href="indice-portafolio.html" class="download-btn" style="margin: 0; padding: 0.6rem 1.3rem; font-size: 0.9rem; background: linear-gradient(45deg, #2b5876, #4e4376);">
+                <i class="fas fa-list-check"></i> Volver al Índice
             </a>
         </div>
 
@@ -95,7 +106,7 @@
             <div style="margin-bottom: 2rem;">
                 <h4 style="color: var(--accent-purple);"><i class="fas fa-bullseye"></i> Objetivo de la actividad</h4>
                 <p style="text-align: justify; color: var(--text-muted);">
-                    Analizar e interpretar los metadatos incrustados en documentos ofimáticos e imágenes digitales utilizando la herramienta <code>ExifTool</code> para identificar autoría, marcas temporales, parámetros técnicos de captura y geolocalización GPS, así como ejecutar el proceso de sanitización y borrado seguro de metadatos.
+                    Analizar e interpretar mediante línea de comandos individual en <code>ExifTool</code> los metadatos incrustados en documentos ofimáticos e imágenes digitales para identificar autoría, marcas temporales, parámetros técnicos de captura y geolocalización GPS, así como ejecutar el proceso de sanitización y borrado seguro de metadatos.
                 </p>
             </div>
 
@@ -107,38 +118,52 @@
 
                 <div class="qa-box">
                     <p class="qa-question">1. ¿Cómo categorizó el archivo INTERPOL?</p>
+                    <pre><code>exiftool.exe -InterpolClassification "infocrim\WOA database application form.docx"</code></pre>
                     <p class="qa-answer"><strong><code>InterpolClassification</code>:</strong> <code>Unclassified</code> (No clasificado).</p>
+                    <img src="img/act15_p1_q1.png" alt="InterpolClassification" class="cmd-img">
                 </div>
 
                 <div class="qa-box">
                     <p class="qa-question">2. ¿Qué template (plantilla) fue utilizado para la elaboración del archivo por parte de INTERPOL?</p>
+                    <pre><code>exiftool.exe -Template "infocrim\WOA database application form.docx"</code></pre>
                     <p class="qa-answer"><strong><code>Template</code>:</strong> <code>G03 Basic Doc SP.dotx</code>.</p>
+                    <img src="img/act15_p1_q2.png" alt="Template" class="cmd-img">
                 </div>
 
                 <div class="qa-box">
                     <p class="qa-question">3. ¿Cuál fue el tiempo total de edición del fichero?</p>
-                    <p class="qa-answer"><strong><code>Total Edit Time</code>:</strong> <code>45 minutes</code></p>
+                    <pre><code>exiftool.exe -TotalEditTime "infocrim\WOA database application form.docx"</code></pre>
+                    <p class="qa-answer"><strong><code>Total Edit Time</code>:</strong> <code>45 minutes</code>.</p>
+                    <img src="img/act15_p1_q3.png" alt="Total Edit Time" class="cmd-img">
                 </div>
 
                 <div class="qa-box">
                     <p class="qa-question">4. Identifique la Compañía propietaria del fichero.</p>
+                    <pre><code>exiftool.exe -Company "infocrim\WOA database application form.docx"</code></pre>
                     <p class="qa-answer"><strong><code>Company</code>:</strong> <code>OIPC - INTERPOL</code>.</p>
+                    <img src="img/act15_p1_q4.png" alt="Company" class="cmd-img">
                 </div>
 
                 <div class="qa-box">
                     <p class="qa-question">5. ¿Quién realizó la última modificación del fichero?</p>
+                    <pre><code>exiftool.exe -LastModifiedBy "infocrim\WOA database application form.docx"</code></pre>
                     <p class="qa-answer"><strong><code>Last Modified By</code>:</strong> <code>Carolyn Lejeune</code>.</p>
+                    <img src="img/act15_p1_q5.png" alt="Last Modified By" class="cmd-img">
                 </div>
 
                 <div class="qa-box">
                     <p class="qa-question">6. ¿Cuál fue la fecha de creación del fichero en investigación?</p>
+                    <pre><code>exiftool.exe -CreateDate -ModifyDate "infocrim\WOA database application form.docx"</code></pre>
                     <p class="qa-answer"><strong><code>Create Date</code>:</strong> <code>2019:05:03 15:35:00Z</code>.</p>
                     <p class="qa-answer"><strong><code>Modify Date</code>:</strong> <code>2019:05:03 16:22:00Z</code>.</p>
+                    <img src="img/act15_p1_q6.png" alt="Create Date" class="cmd-img">
                 </div>
 
                 <div class="qa-box">
                     <p class="qa-question">7. De acuerdo al análisis de metadatos del fichero de INTERPOL, identifique el creador del mismo.</p>
+                    <pre><code>exiftool.exe -Creator "infocrim\WOA database application form.docx"</code></pre>
                     <p class="qa-answer"><strong><code>Creator</code>:</strong> <code>Carolyn Lejeune</code>.</p>
+                    <img src="img/act15_p1_q7.png" alt="Creator" class="cmd-img">
                 </div>
             </div>
 
@@ -150,27 +175,36 @@
 
                 <div class="qa-box">
                     <p class="qa-question">1. ¿Cuál fue la apertura / ISO utilizada?</p>
-                    <p class="qa-answer"><strong><code>ISO</code>:</strong> <code>100</code></p>
+                    <pre><code>exiftool.exe -ISO "infocrim\XiaomiMiA2Lite.jpg"</code></pre>
+                    <p class="qa-answer"><strong><code>ISO</code>:</strong> <code>100</code>.</p>
+                    <img src="img/act15_p2_q1.png" alt="ISO" class="cmd-img">
                 </div>
 
                 <div class="qa-box">
                     <p class="qa-question">2. ¿Cuál es la longitud focal de la cámara con la que fue capturada la imagen?</p>
+                    <pre><code>exiftool.exe -FocalLength "infocrim\XiaomiMiA2Lite.jpg"</code></pre>
                     <p class="qa-answer"><strong><code>Focal Length</code>:</strong> <code>3.8 mm</code>.</p>
+                    <img src="img/act15_p2_q2.png" alt="Focal Length" class="cmd-img">
                 </div>
 
                 <div class="qa-box">
                     <p class="qa-question">3. Señale si se utilizó la captura con Flash para obtener la imagen.</p>
-                    <p class="qa-answer"><strong><code>Flash</code>: <code>Off</code>.</p>
+                    <pre><code>exiftool.exe -Flash "infocrim\XiaomiMiA2Lite.jpg"</code></pre>
+                    <p class="qa-answer"><strong><code>Flash</code>:</strong> <code>Off, Did not fire</code>.</p>
+                    <img src="img/act15_p2_q3.png" alt="Flash" class="cmd-img">
                 </div>
 
                 <div class="qa-box">
                     <p class="qa-question">4. Señale la fecha de creación del archivo.</p>
+                    <pre><code>exiftool.exe -CreateDate -DateTimeOriginal "infocrim\XiaomiMiA2Lite.jpg"</code></pre>
                     <p class="qa-answer"><strong><code>Create Date</code> / <code>Date/Time Original</code>:</strong> <code>2020:05:28 18:11:41</code>.</p>
-                    <p class="qa-answer"><strong><code>File Creation Date/Time</code>:</strong> <code>2020:12:27 08:20:12</code>.</p>
+                    <img src="img/act15_p2_q4.png" alt="Create Date" class="cmd-img">
                 </div>
 
                 <div class="qa-box">
                     <p class="qa-question">5. Identifique los datos de ubicación GPS y señale el lugar exacto dónde la fotografía fue tomada.</p>
+                    <pre><code>exiftool.exe -GPSAltitude -GPSDateTime -GPSLatitude -GPSLongitude "infocrim\XiaomiMiA2Lite.jpg"
+exiftool.exe -GPSPosition "infocrim\XiaomiMiA2Lite.jpg"</code></pre>
                     <ul style="margin-left: 1.5rem; color: var(--text-muted); font-size: 0.92rem; margin-bottom: 0.8rem;">
                         <li><strong>GPS Latitude:</strong> <code>51 deg 15' 12.99" N</code></li>
                         <li><strong>GPS Longitude:</strong> <code>0 deg 32' 21.93" W</code></li>
@@ -178,23 +212,26 @@
                         <li><strong>GPS Altitude:</strong> <code>96.7 m Below Sea Level</code></li>
                         <li><strong>GPS Date/Time:</strong> <code>2020:05:28 17:11:42Z</code></li>
                     </ul>
+                    <img src="img/act15_p2_q5a.png" alt="GPS Metadata" class="cmd-img">
+                    <img src="img/act15_p2_q5b.png" alt="GPS Position" class="cmd-img">
                     <div style="text-align: center; margin: 1.5rem 0; display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
-                        <figure style="max-width: 48%; margin: 0;">
-                            <img src="img/lugarExacto.png" alt="Acceso Root" style="width: 100%; border: 1px solid var(--card-border); border-radius: 5px;" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjE1MCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iIzMzMyIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiM5OTkiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPltJbnNlcnRhIHR1IGltYWdlbiBhZXXDrV08L3RleHQ+PC9zdmc+'">
-                            <figcaption style="color: var(--text-muted); font-size: 0.85rem; text-align: center; margin-top: 0.5rem; font-style: italic;">Figura 1: Lugar exacto donde se tomó la fotografía.</figcaption>
+                        <figure style="max-width: 85%; margin: 0;">
+                            <img src="img/lugarExacto.png" alt="Lugar exacto en Google Maps" style="width: 100%; border: 1px solid var(--card-border); border-radius: 5px;">
+                            <figcaption style="color: var(--text-muted); font-size: 0.85rem; text-align: center; margin-top: 0.5rem; font-style: italic;">Figura 1: Lugar exacto donde se tomó la fotografía (Guildford, Reino Unido).</figcaption>
                         </figure>
                     </div>
                 </div>
 
                 <div class="qa-box">
                     <p class="qa-question">6. Elimine todos los metadatos de la muestra que se analiza.</p>
-                    <p class="qa-answer"> Se ejecutó el comando para eliminar todas las etiquetas EXIF/GPS del archivo de muestra:</p>
+                    <p class="qa-answer">Se ejecutó el comando para eliminar todas las etiquetas EXIF/GPS del archivo de muestra:</p>
                     <pre><code>exiftool.exe -all= "infocrim\XiaomiMiA2Lite.jpg"</code></pre>
                     <p class="qa-answer">Este comando remueve la totalidad de los metadatos incrustados, mostrando la confirmación <code>1 image files updated</code> y generando automáticamente un respaldo del archivo original (<code>XiaomiMiA2Lite.jpg_original</code>).</p>
+                    <img src="img/act15_p2_q6_cmd.png" alt="Eliminación de metadatos CMD" class="cmd-img">
                     <div style="text-align: center; margin: 1.5rem 0; display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
-                        <figure style="max-width: 48%; margin: 0;">
-                            <img src="img/docMetadatos.png" alt="Acceso Root" style="width: 100%; border: 1px solid var(--card-border); border-radius: 5px;" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjE1MCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iIzMzMyIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiM5OTkiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPltJbnNlcnRhIHR1IGltYWdlbiBhZXXDrV08L3RleHQ+PC9zdmc+'">
-                            <figcaption style="color: var(--text-muted); font-size: 0.85rem; text-align: center; margin-top: 0.5rem; font-style: italic;">Figura 2: Documento sin metadatos.</figcaption>
+                        <figure style="max-width: 65%; margin: 0;">
+                            <img src="img/docMetadatos.png" alt="Documento sin metadatos" style="width: 100%; border: 1px solid var(--card-border); border-radius: 5px;">
+                            <figcaption style="color: var(--text-muted); font-size: 0.85rem; text-align: center; margin-top: 0.5rem; font-style: italic;">Figura 2: Archivo actualizado sin metadatos y respaldo original.</figcaption>
                         </figure>
                     </div>
                 </div>

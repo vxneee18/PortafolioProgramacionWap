@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Índice-Portafolio - Portafolio Vane</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .index-header-box {
+            background: rgba(0, 0, 0, 0.35);
+            border: 1px solid var(--card-border);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1rem;
+        }
+        .index-header-item span {
+            display: block;
+            font-size: 0.78rem;
+            color: var(--accent-purple);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-weight: 600;
+        }
+        .index-header-item strong {
+            font-size: 0.95rem;
+            color: var(--text-main);
+        }
+        .index-table-wrapper {
+            overflow-x: auto;
+            border-radius: 12px;
+            border: 1px solid var(--card-border);
+            background: rgba(0, 0, 0, 0.38);
+        }
+        .index-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.92rem;
+        }
+        .index-table th, .index-table td {
+            padding: 1rem 1.1rem;
+            text-align: left;
+            border-bottom: 1px solid rgba(123, 44, 191, 0.25);
+            vertical-align: middle;
+        }
+        .index-table th {
+            background: rgba(90, 24, 154, 0.5);
+            color: var(--accent-purple);
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.82rem;
+            letter-spacing: 0.5px;
+        }
+        .index-table tr:hover {
+            background: rgba(123, 44, 191, 0.14);
+        }
+        .code-badge {
+            display: inline-block;
+            background: rgba(157, 78, 221, 0.2);
+            border: 1px solid var(--light-purple);
+            color: #e0aaff;
+            padding: 0.25rem 0.7rem;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            white-space: nowrap;
+        }
+        .pr-badge {
+            background: rgba(76, 175, 80, 0.2);
+            border-color: #4CAF50;
+            color: #81C784;
+        }
+        .index-link {
+            color: var(--text-main);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .index-link:hover {
+            color: var(--accent-purple);
+        }
+        .actions-cell {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 0.6rem;
+            flex-wrap: nowrap;
+        }
+        .btn-open-tab {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: linear-gradient(45deg, var(--primary-purple), var(--secondary-purple));
+            color: #fff;
+            text-decoration: none;
+            padding: 0.45rem 0.9rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            white-space: nowrap;
+            transition: all 0.25s ease;
+            box-shadow: 0 3px 10px rgba(123, 44, 191, 0.35);
+        }
+        .btn-open-tab:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px var(--glow-color);
+            color: #fff;
+        }
+        .btn-pdf-tab {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: linear-gradient(45deg, #2b5876, #4e4376);
+            border: 1px solid rgba(199, 125, 255, 0.35);
+            color: #fff;
+            text-decoration: none;
+            padding: 0.45rem 0.9rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            white-space: nowrap;
+            transition: all 0.25s ease;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+        }
+        .btn-pdf-tab:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(78, 67, 118, 0.8);
+            border-color: var(--accent-purple);
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-animation">
+        <div id="stars"></div>
+        <div id="stars2"></div>
+        <div id="stars3"></div>
+    </div>
+
+    <header class="header header-secondary">
+        <div class="header-container">
+            <div class="branding">
+                <h1>Karla Vanessa Gonzalez Espinoza <span>("Vane")</span></h1>
+                <h2>CNO IV - Seguridad Informática</h2>
+                <div class="academic-info">
+                    <p><i class="fas fa-university"></i> Universidad Politécnica de San Luis Potosí</p>
+                    <p><i class="fas fa-calendar-alt"></i> Periodo Otoño 2026 | 7mo Semestre</p>
+                </div>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="indice-portafolio.html" class="active">Índice-Portafolio</a></li>
+                    <li><a href="actividades.html">Actividades</a></li>
+                    <li><a href="road-to-hall-of-fame.html">Road to Hall of Fame</a></li>
+                    <li><a href="proyectos.html">Proyectos</a></li>
+                    <li><a href="index.html#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content" style="max-width: 1100px; margin-top: 160px;">
+        <div class="card reveal" style="padding: 3rem;">
+            <h2 style="color: var(--light-purple); font-size: 2.1rem; margin-bottom: 0.4rem;">
+                <i class="fas fa-list-check"></i> Índice de Actividades del Portafolio
+            </h2>
+            <p style="color: var(--accent-purple); font-size: 1.05rem; margin-bottom: 1.5rem; border-bottom: 1px solid var(--card-border); padding-bottom: 1rem;">
+                Relación oficial de las 18 actividades y proyectos integradores para revisión (apertura en nueva pestaña).
+            </p>
+
+            <div class="index-header-box">
+                <div class="index-header-item">
+                    <span>Estudiante</span>
+                    <strong>Karla Vanessa Gonzalez Espinoza (182928)</strong>
+                </div>
+                <div class="index-header-item">
+                    <span>Asignatura</span>
+                    <strong>CNO IV — Seguridad Informática</strong>
+                </div>
+                <div class="index-header-item">
+                    <span>Docente</span>
+                    <strong>Mtro. Servando López Contreras</strong>
+                </div>
+                <div class="index-header-item">
+                    <span>Total de Entregables</span>
+                    <strong>18 Actividades y Proyectos Evaluables</strong>
+                </div>
+            </div>
+
+            <div class="index-table-wrapper">
+                <table class="index-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 5%;">#</th>
+                            <th style="width: 10%;">Clave</th>
+                            <th>Título de la Actividad / Proyecto</th>
+                            <th style="width: 24%; text-align: center;">Accesos Directos</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- 1: Act.01 -->
+                        <tr>
+                            <td><strong>01</strong></td>
+                            <td><span class="code-badge">Act.01</span></td>
+                            <td>
+                                <a href="actividad1.html" target="_blank" rel="noopener noreferrer" class="index-link">
+                                    Act.01 - Análisis en grupo de un ciberataque real y su impacto empresarial.
+                                </a>
+                            </td>
+                            <td>
+                                <div class="actions-cell">
+                                    <a href="actividad1.html" target="_blank" rel="noopener noreferrer" class="btn-open-tab">
+                                        Página <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="reportes/Equipo5-act01.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf-tab">
+                                        PDF <i class="fas fa-file-pdf"></i>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- 2: Act.03 -->
+                        <tr>
+                            <td><strong>02</strong></td>
+                            <td><span class="code-badge">Act.03</span></td>
+                            <td>
+                                <a href="actividad3.html" target="_blank" rel="noopener noreferrer" class="index-link">
+                                    Act.03 - No presiones Esc... todavía.
+                                </a>
+                            </td>
+                            <td>
+                                <div class="actions-cell">
+                                    <a href="actividad3.html" target="_blank" rel="noopener noreferrer" class="btn-open-tab">
+                                        Página <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="reportes/GonzalezEspinozaKarlaVanessa-ACT03.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf-tab">
+                                        PDF <i class="fas fa-file-pdf"></i>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- 3: Act.04 -->
+                        <tr>
+                            <td><strong>03</strong></td>
+                            <td><span class="code-badge">Act.04</span></td>
+                            <td>
+                                <a href="actividad4.html" target="_blank" rel="noopener noreferrer" class="index-link">
+                                    Act.04 - Una página demasiado convincente.
+                                </a>
+                            </td>
+                            <td>
+                                <div class="actions-cell">
+                                    <a href="actividad4.html" target="_blank" rel="noopener noreferrer" class="btn-open-tab">
+                                        Página <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="reportes/GonzalezEspinozaKarlaVanessa-ACT04.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf-tab">
+                                        PDF <i class="fas fa-file-pdf"></i>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- 4: Act.07 -->
+                        <tr>
+                            <td><strong>04</strong></td>
+                            <td><span class="code-badge">Act.07</span></td>
+                            <td>
+                                <a href="actividad7.html" target="_blank" rel="noopener noreferrer" class="index-link">
+                                    Act.07 - Road to hall of fame (Lab File Path traversal - simple case).
+                                </a>
+                            </td>
+                            <td>
+                                <div class="actions-cell">
+                                    <a href="actividad7.html" target="_blank" rel="noopener noreferrer" class="btn-open-tab">
+                                        Página <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="reportes/ReporteAct7_182928.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf-tab">
+                                        PDF <i class="fas fa-file-pdf"></i>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- 5: Act.08 -->
+                        <tr>
+                            <td><strong>05</strong></td>
+                            <td><span class="code-badge">Act.08</span></td>
+                            <td>
+                                <a href="actividad8.html" target="_blank" rel="noopener noreferrer" class="index-link">
+                                    Act.08 - Road to hall of fame (Lab File Path traversal - traversal sequences blocked with absolute path bypass).
+                                </a>
+                            </td>
+                            <td>
+                                <div class="actions-cell">
+                                    <a href="actividad8.html" target="_blank" rel="noopener noreferrer" class="btn-open-tab">
+                                        Página <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="reportes/ReporteAct8_182928.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf-tab">
+                                        PDF <i class="fas fa-file-pdf"></i>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- 6: Act.09 -->
+                        <tr>
+                            <td><strong>06</strong></td>
+                            <td><span class="code-badge">Act.09</span></td>
+                            <td>
+                                <a href="actividad9.html" target="_blank" rel="noopener noreferrer" class="index-link">
+                                    Act.09 - Road to hall of fame (Lab File Path traversal - traversal sequences stripped non-recursively).
+                                </a>
+                            </td>
+                            <td>
+                                <div class="actions-cell">
+                                    <a href="actividad9.html" target="_blank" rel="noopener noreferrer" class="btn-open-tab">
+                                        Página <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="reportes/ReporteAct9_182928.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf-tab">
+                                        PDF <i class="fas fa-file-pdf"></i>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- 7: Act.10 -->
+                        <tr>
+                            <td><strong>07</strong></td>
+                            <td><span class="code-badge">Act.10</span></td>
+                            <td>
+                                <a href="actividad10.html" target="_blank" rel="noopener noreferrer" class="index-link">
+                                    Act.10 - Road to hall of fame (Lab File Path traversal - traversal sequences stripped with superfluous url-decode).
+                                </a>
+                            </td>
+                            <td>
+                                <div class="actions-cell">
+                                    <a href="actividad10.html" target="_blank" rel="noopener noreferrer" class="btn-open-tab">
+                                        Página <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="reportes/ReporteAct10_182928.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf-tab">
+                                        PDF <i class="fas fa-file-pdf"></i>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- 8: Act.11 -->
+                        <tr>
+                            <td><strong>08</strong></td>
+                            <td><span class="code-badge">Act.11</span></td>
+                            <td>
+                                <a href="actividad11.html" target="_blank" rel="noopener noreferrer" class="index-link">
+                                    Act.11 - Road to hall of fame (Lab File Path traversal - validation of start of path).
+                                </a>
+                            </td>
+                            <td>
+                                <div class="actions-cell">
+                                    <a href="actividad11.html" target="_blank" rel="noopener noreferrer" class="btn-open-tab">
+                                        Página <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="reportes/ReporteAct11_182928.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf-tab">
+                                        PDF <i class="fas fa-file-pdf"></i>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- 9: Act.12 -->
+                        <tr>
+                            <td><strong>09</strong></td>
+                            <td><span class="code-badge">Act.12</span></td>
+                            <td>
+                                <a href="actividad12.html" target="_blank" rel="noopener noreferrer" class="index-link">
+                                    Act.12 - Road to hall of fame (Lab File Path traversal - validation of file extensión with null byte bypass).
+                                </a>
+                            </td>
+                            <td>
+                                <div class="actions-cell">
+                                    <a href="actividad12.html" target="_blank" rel="noopener noreferrer" class="btn-open-tab">
+                                        Página <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="reportes/ReporteAct12_182928.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf-tab">
+                                        PDF <i class="fas fa-file-pdf"></i>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- 10: Act.13 -->
+                        <tr>
+                            <td><strong>10</strong></td>
+                            <td><span class="code-badge">Act.13</span></td>
+                            <td>
+                                <a href="actividad13.html" target="_blank" rel="noopener noreferrer" class="index-link">
+                                    Act.13 - Red team report: pentesting My File Server 1.
+                                </a>
+                            </td>
+                            <td>
+                                <div class="actions-cell">
+                                    <a href="actividad13.html" target="_blank" rel="noopener noreferrer" class="btn-open-tab">
+                                        Página <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="reportes/ReporteAct13_Pentesting.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf-tab">
+                                        PDF <i class="fas fa-file-pdf"></i>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- 11: Act.15 -->
+                        <tr>
+                            <td><strong>11</strong></td>
+                            <td><span class="code-badge">Act.15</span></td>
+                            <td>
+                                <a href="actividad15.html" target="_blank" rel="noopener noreferrer" class="index-link">
+                                    Act.15 - La fotografía como testigo: extracción de metadatos GPS para geolocalización.
+                                </a>
+                            </td>
+                            <td>
+                                <div class="actions-cell">
+                                    <a href="actividad15.html" target="_blank" rel="noopener noreferrer" class="btn-open-tab">
+                                        Página <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="reportes/GonzalezEspinozaKarlaVanessa-ACT15.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf-tab">
+                                        PDF <i class="fas fa-file-pdf"></i>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- 12: Act.16 -->
+                        <tr>
+                            <td><strong>12</strong></td>
+                            <td><span class="code-badge">Act.16</span></td>
+                            <td>
+                                <a href="actividad16.html" target="_blank" rel="noopener noreferrer" class="index-link">
+                                    Act.16 - La verdad en los bits: adquisición forense con FTK Imager.
+                                </a>
+                            </td>
+                            <td>
+                                <div class="actions-cell">
+                                    <a href="actividad16.html" target="_blank" rel="noopener noreferrer" class="btn-open-tab">
+                                        Página <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="reportes/GonzalezEspinozaKarlaVanessa-ACT16.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf-tab">
+                                        PDF <i class="fas fa-file-pdf"></i>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- 13: Act.17 -->
+                        <tr>
+                            <td><strong>13</strong></td>
+                            <td><span class="code-badge">Act.17</span></td>
+                            <td>
+                                <a href="actividad17.html" target="_blank" rel="noopener noreferrer" class="index-link">
+                                    Act.17 - La memoria del crimen: extracción de evidencia de un volcado RAM.
+                                </a>
+                            </td>
+                            <td>
+                                <div class="actions-cell">
+                                    <a href="actividad17.html" target="_blank" rel="noopener noreferrer" class="btn-open-tab">
+                                        Página <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="reportes/GonzalezEspinozaKarlaVanessa-ACT17.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf-tab">
+                                        PDF <i class="fas fa-file-pdf"></i>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- 14: Act.18 -->
+                        <tr>
+                            <td><strong>14</strong></td>
+                            <td><span class="code-badge">Act.18</span></td>
+                            <td>
+                                <a href="actividad18.html" target="_blank" rel="noopener noreferrer" class="index-link">
+                                    Act.18 - La investigación forense: la huella digital de un cibercriminal.
+                                </a>
+                            </td>
+                            <td>
+                                <div class="actions-cell">
+                                    <a href="actividad18.html" target="_blank" rel="noopener noreferrer" class="btn-open-tab">
+                                        Página <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="reportes/GonzalezEspinozaKarlaVanessa-ACT18.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf-tab">
+                                        PDF <i class="fas fa-file-pdf"></i>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- 15: Act.19 -->
+                        <tr>
+                            <td><strong>15</strong></td>
+                            <td><span class="code-badge">Act.19</span></td>
+                            <td>
+                                <a href="actividad19.html" target="_blank" rel="noopener noreferrer" class="index-link">
+                                    Act.19 - Los primeros minutos cuentan: adquisición forense en escenas del crimen digital.
+                                </a>
+                            </td>
+                            <td>
+                                <div class="actions-cell">
+                                    <a href="actividad19.html" target="_blank" rel="noopener noreferrer" class="btn-open-tab">
+                                        Página <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="reportes/GonzalezEspinozaKarlaVanessa-ACT19.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf-tab">
+                                        PDF <i class="fas fa-file-pdf"></i>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- 16: PR01 -->
+                        <tr>
+                            <td><strong>16</strong></td>
+                            <td><span class="code-badge pr-badge">PR01</span></td>
+                            <td>
+                                <a href="pr01.html" target="_blank" rel="noopener noreferrer" class="index-link">
+                                    PR01 - De la teoría a la práctica: walkthrough en acción (guía y video).
+                                </a>
+                            </td>
+                            <td>
+                                <div class="actions-cell">
+                                    <a href="pr01.html" target="_blank" rel="noopener noreferrer" class="btn-open-tab">
+                                        Página <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="reportes/GonzalezEspinozaKarlaVanessa-PR01.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf-tab">
+                                        PDF <i class="fas fa-file-pdf"></i>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- 17: PR02 -->
+                        <tr>
+                            <td><strong>17</strong></td>
+                            <td><span class="code-badge pr-badge">PR02</span></td>
+                            <td>
+                                <a href="pr02.html" target="_blank" rel="noopener noreferrer" class="index-link">
+                                    PR02 - Blindando la información: gobernanza y cumplimiento.
+                                </a>
+                            </td>
+                            <td>
+                                <div class="actions-cell">
+                                    <a href="pr02.html" target="_blank" rel="noopener noreferrer" class="btn-open-tab">
+                                        Página <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="reportes/GonzalezEspinozaKarlaVanessaPR02.zip" target="_blank" rel="noopener noreferrer" class="btn-pdf-tab" title="Descargar paquete PR02">
+                                        PDF / ZIP <i class="fas fa-file-pdf"></i>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- 18: PR03 -->
+                        <tr>
+                            <td><strong>18</strong></td>
+                            <td><span class="code-badge pr-badge">PR03</span></td>
+                            <td>
+                                <a href="pr03.html" target="_blank" rel="noopener noreferrer" class="index-link">
+                                    PR03 - Operación narcos.
+                                </a>
+                            </td>
+                            <td>
+                                <div class="actions-cell">
+                                    <a href="pr03.html" target="_blank" rel="noopener noreferrer" class="btn-open-tab">
+                                        Página <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="reportes/GonzalezEspinozaKarlaVanessa-PR03.pdf" target="_blank" rel="noopener noreferrer" class="btn-pdf-tab">
+                                        PDF <i class="fas fa-file-pdf"></i>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Karla Vanessa Gonzalez Espinoza ("Vane")</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

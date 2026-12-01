@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 01 - Portafolio Vane</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        code {
+            background: rgba(157, 78, 221, 0.18);
+            color: #e0aaff;
+            padding: 0.15rem 0.45rem;
+            border-radius: 5px;
+            font-family: Consolas, Monaco, 'Courier New', monospace;
+            font-size: 0.88em;
+        }
+        .team-box {
+            background: rgba(0, 0, 0, 0.35);
+            border: 1px solid var(--card-border);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 2.5rem;
+        }
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 0.6rem 1.5rem;
+            margin-top: 0.8rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        .step-box {
+            margin-bottom: 1.75rem;
+            background: rgba(0, 0, 0, 0.3);
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 4px solid var(--primary-purple);
+        }
+        .step-box p {
+            text-align: justify;
+            color: var(--text-muted);
+            margin-bottom: 0.75rem;
+        }
+        .step-box p:last-child {
+            margin-bottom: 0;
+        }
+        .step-box strong {
+            color: var(--text-main);
+        }
+        .timeline-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.25rem;
+            margin: 1.5rem 0;
+        }
+        .timeline-item {
+            background: rgba(90, 24, 154, 0.16);
+            border: 1px solid var(--card-border);
+            border-radius: 12px;
+            padding: 1.25rem;
+            position: relative;
+        }
+        .timeline-item .step-num {
+            display: inline-block;
+            background: var(--primary-purple);
+            color: #fff;
+            font-weight: 700;
+            font-size: 0.8rem;
+            padding: 0.2rem 0.7rem;
+            border-radius: 15px;
+            margin-bottom: 0.6rem;
+        }
+        .timeline-item p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            text-align: justify;
+        }
+        .results-table-wrapper {
+            overflow-x: auto;
+            margin: 1.5rem 0;
+            border-radius: 12px;
+            border: 1px solid var(--card-border);
+        }
+        .results-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.88rem;
+            background: rgba(0, 0, 0, 0.4);
+        }
+        .results-table th, .results-table td {
+            padding: 0.9rem 1rem;
+            text-align: left;
+            border-bottom: 1px solid rgba(123, 44, 191, 0.25);
+            vertical-align: top;
+        }
+        .results-table th {
+            background: rgba(90, 24, 154, 0.45);
+            color: var(--accent-purple);
+            font-weight: 600;
+        }
+        .results-table tr:hover {
+            background: rgba(123, 44, 191, 0.12);
+        }
+        .total-row td {
+            background: rgba(90, 24, 154, 0.3);
+            color: #fff;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-animation">
+        <div id="stars"></div>
+        <div id="stars2"></div>
+        <div id="stars3"></div>
+    </div>
+
+    <header class="header header-secondary">
+        <div class="header-container">
+            <div class="branding">
+                <h1>Karla Vanessa Gonzalez Espinoza <span>("Vane")</span></h1>
+                <h2>CNO IV - Seguridad Informática</h2>
+                <div class="academic-info">
+                    <p><i class="fas fa-university"></i> Universidad Politécnica de San Luis Potosí</p>
+                    <p><i class="fas fa-calendar-alt"></i> Periodo Otoño 2026 | 7mo Semestre</p>
+                </div>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="indice-portafolio.html">Índice-Portafolio</a></li>
+                    <li><a href="actividades.html" class="active">Actividades</a></li>
+                    <li><a href="road-to-hall-of-fame.html">Road to Hall of Fame</a></li>
+                    <li><a href="proyectos.html">Proyectos</a></li>
+                    <li><a href="index.html#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content" style="max-width: 960px; margin-top: 150px;">
+        <div style="margin-bottom: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="actividades.html" class="download-btn" style="margin: 0; padding: 0.6rem 1.3rem; font-size: 0.9rem;">
+                <i class="fas fa-arrow-left"></i> Volver a Actividades
+            </a>
+            <a href="indice-portafolio.html" class="download-btn" style="margin: 0; padding: 0.6rem 1.3rem; font-size: 0.9rem; background: linear-gradient(45deg, #2b5876, #4e4376);">
+                <i class="fas fa-list-check"></i> Volver al Índice
+            </a>
+        </div>
+
+        <div class="card reveal" style="padding: 3rem;">
+            <h2 style="color: var(--light-purple); font-size: 2rem; margin-bottom: 0.4rem;">
+                Actividad 01: Análisis en Grupo de un Ciberataque Real y su Impacto Empresarial
+            </h2>
+            <p style="color: var(--accent-purple); font-size: 1.2rem; font-weight: 600; margin-bottom: 1.5rem; border-bottom: 1px solid var(--card-border); padding-bottom: 1rem;">
+                Caso de Estudio: Ciberataque a PEMEX (Ransomware DoppelPaymer)
+            </p>
+
+            <!-- Datos del Equipo -->
+            <div class="team-box">
+                <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; border-bottom: 1px dashed rgba(123,44,191,0.4); padding-bottom: 0.8rem;">
+                    <div>
+                        <span style="color: var(--accent-purple); font-weight: 600;"><i class="fas fa-users"></i> Equipo 5</span>
+                    </div>
+                    <div>
+                        <span style="color: var(--text-muted); font-size: 0.9rem;"><strong>Profesor:</strong> Mtro. Servando López Contreras</span>
+                    </div>
+                </div>
+                <div class="team-grid">
+                    <div><i class="fas fa-user-shield" style="color: var(--light-purple);"></i> Briano Montalvo Luis Enrique — <code>184914</code></div>
+                    <div><i class="fas fa-user-shield" style="color: var(--light-purple);"></i> Contreras Esparza Arturo — <code>184565</code></div>
+                    <div><i class="fas fa-user-shield" style="color: var(--light-purple);"></i> García Morales Alejandro — <code>183793</code></div>
+                    <div><i class="fas fa-user-shield" style="color: var(--light-purple);"></i> Ortega Jiménez Juan Francisco — <code>184918</code></div>
+                    <div><i class="fas fa-user-shield" style="color: var(--light-purple);"></i> Gonzalez Diaz Aaron Emanuel — <code>182447</code></div>
+                    <div><i class="fas fa-user-shield" style="color: var(--accent-purple);"></i> <strong>González Espinoza Karla Vanessa — <code>182928</code></strong></div>
+                    <div><i class="fas fa-user-shield" style="color: var(--light-purple);"></i> Lizeth Infante Martínez — <code>18426</code></div>
+                </div>
+            </div>
+
+            <!-- INTRODUCCIÓN Y 1. CONTEXTO GENERAL -->
+            <div style="margin-bottom: 3rem;">
+                <h3 style="color: var(--accent-purple); font-size: 1.35rem; margin-bottom: 1rem; border-bottom: 1px dashed var(--card-border); padding-bottom: 0.5rem;">
+                    <i class="fas fa-book-open"></i> 1. Introducción y Contexto General del Ataque
+                </h3>
+                <div class="step-box">
+                    <p>En noviembre de 2019, <strong>Petróleos Mexicanos (PEMEX)</strong>, una de las empresas estratégicas más importantes del sector energético mexicano, sufrió un ciberataque mediante el ransomware <strong><code>DoppelPaymer</code></strong>. El incidente comprometió parte de su infraestructura corporativa de Tecnologías de la Información, provocó el cifrado de sistemas y estuvo relacionado con la extracción de información sensible. Aunque PEMEX informó que sus actividades de producción y abastecimiento continuaron operando, diversos procesos administrativos y equipos de cómputo resultaron afectados.</p>
+                    <p>El caso resulta relevante debido a que investigaciones posteriores identificaron deficiencias previas de ciberseguridad, como sistemas operativos obsoletos, falta de actualización de parches y vulnerabilidades en servidores <code>Microsoft SharePoint</code>. El objetivo de este documento es analizar técnicamente el desarrollo del ataque, sus posibles vectores de entrada, las vulnerabilidades y fallas que facilitaron el incidente, así como sus consecuencias operativas, económicas y estratégicas.</p>
+                </div>
+
+                <div class="step-box">
+                    <p><strong>Contexto general del ataque:</strong> El día <strong>10 de noviembre de 2019</strong>, México sufrió un ataque en uno de sus organismos más importantes: PEMEX (Petróleos Mexicanos).</p>
+                    <p>PEMEX aseguró, ante la ola de desinformación y documentos apócrifos, que sus equipos de operación y producción se encontraban completamente blindados. La red interna de PEMEX, al igual que todas las grandes empresas e instituciones gubernamentales y financieras, nacionales e internacionales, recibe con frecuencia amenazas y ataques cibernéticos.</p>
+                    <p><code>DoppelPaymer</code> tuvo distintos acercamientos, principalmente el <strong><em>spear phishing</em></strong> dirigido a los empleados, lo cual permitió el uso de diferentes técnicas como <strong>Drive-by Compromise (Técnica MITRE ATT&amp;CK <code>T0817</code>)</strong>. Esto les facilitó descargar software malicioso y la infección de documentos de Microsoft Office, los cuales comprometían los equipos de los empleados.</p>
+                </div>
+            </div>
+
+            <!-- LÍNEA DE TIEMPO -->
+            <div style="margin-bottom: 3rem;">
+                <h3 style="color: var(--accent-purple); font-size: 1.35rem; margin-bottom: 1rem; border-bottom: 1px dashed var(--card-border); padding-bottom: 0.5rem;">
+                    <i class="fas fa-history"></i> 2. Línea de Tiempo del Incidente
+                </h3>
+
+                <div class="timeline-grid">
+                    <div class="timeline-item">
+                        <span class="step-num"><i class="fas fa-envelope-open-text"></i> Fase 1 · 10 de noviembre de 2019</span>
+                        <p>El incidente comenzó cuando un empleado descargó malware; acorde al reporte de <strong>CyOTE</strong>, el acercamiento inicial fue mediante campañas de <strong><em>spear phishing</em></strong>.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="step-num"><i class="fas fa-globe"></i> Fase 2 · Drive-by Compromise (T0817)</span>
+                        <p>Acorde a CyOTE, los operadores de <strong>Dridex</strong> también tuvieron acercamiento inicial con <code>DRIVE-BY COMPROMISE TECHNIQUE (T0817)</code>: el usuario infecta su equipo al visitar una página web comprometida donde el navegador descarga software malicioso haciéndose pasar por actualizaciones.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="step-num"><i class="fas fa-network-wired"></i> Fase 3 · Propagación (T0836)</span>
+                        <p>Mediante el uso de la técnica <strong>Modify Parameter (<code>T0836</code>)</strong> y movimiento lateral, la infección continuó propagándose hacia más equipos de empleados dentro de la red corporativa.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="step-num"><i class="fas fa-lock"></i> Fase 4 · Escalada y Despliegue</span>
+                        <p>Tras escalar privilegios dentro del dominio, los atacantes desplegaron <strong><code>DoppelPaymer</code></strong>, un ransomware enfocado en objetivos corporativos de alto valor (<em>Big Game Hunting</em>).</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="step-num"><i class="fab fa-bitcoin"></i> Fase 5 · Exigencia de Rescate</span>
+                        <p>Los atacantes exigen un pago de <strong><code>565 Bitcoin</code></strong>, equivalente en ese momento a <strong><code>$4,899,295.80 USD</code></strong> y aproximadamente <strong><code>$95,879,278.80 MXN</code></strong>.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="step-num"><i class="fas fa-user-secret"></i> Fase 6 · Filtración y Respuesta (11/11/2019)</span>
+                        <p>Información sensible es filtrada a través del sitio de <code>DoppelPaymer</code> (incluyendo configuración <strong>OT</strong>). El día <strong>11/11/2019</strong>, PEMEX afirma oficialmente que la operación y producción funciona con normalidad.</p>
+                    </div>
+                </div>
+
+                <div class="step-box" style="border-left-color: var(--accent-purple);">
+                    <p><strong><i class="fas fa-info-circle"></i> Notas Técnicas de la Línea de Tiempo:</strong></p>
+                    <ul style="margin-left: 1.5rem; color: var(--text-muted); font-size: 0.9rem;">
+                        <li style="margin-bottom: 0.4rem;">Durante la época del ataque el tipo de cambio del peso respecto al dólar rondaba un valor de <code>$19.57 MXN</code> (y <code>$19.12 MXN</code> en el promedio anual de Banxico 2019).</li>
+                        <li style="margin-bottom: 0.4rem;">Acorde a <strong>IBM</strong>, <strong>OT (Tecnología Operacional)</strong> es la tecnología utilizada para controlar, monitorear y automatizar dispositivos físicos e industriales (<code>https://www.ibm.com/mx-es/think/topics/ot-security</code>).</li>
+                        <li><strong>Dridex</strong> (vinculado al grupo criminal <em>Evil Corp</em>) es tanto una organización cibercriminal como un troyano bancario/cargador del mismo nombre empleado para el acceso inicial.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 2: TABLA TÉCNICA DEL ATAQUE -->
+            <div style="margin-bottom: 3rem;">
+                <h3 style="color: var(--accent-purple); font-size: 1.35rem; margin-bottom: 1rem; border-bottom: 1px dashed var(--card-border); padding-bottom: 0.5rem;">
+                    <i class="fas fa-table"></i> 3. Tabla Técnica del Ataque
+                </h3>
+                <div class="results-table-wrapper">
+                    <table class="results-table">
+                        <thead>
+                            <tr>
+                                <th style="width: 30%;">Elemento</th>
+                                <th>Descripción Técnica</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Tipo de Ataque</strong></td>
+                                <td>Se trató de un ataque de <strong>ransomware y extorsión cibernética de doble impacto</strong>, el cual combinó el cifrado masivo de sistemas de información con la exfiltración previa de datos sensibles.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Actor o Grupo Atacante</strong></td>
+                                <td>El incidente involucró a múltiples actores del cibercrimen organizados por etapas, incluyendo operadores de botnets (<strong>Emotet / Dridex</strong>), intermediarios de acceso inicial (<em>Initial Access Brokers</em>) y el grupo operador de <strong>DoppelPaymer</strong>.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Vector de Entrada</strong></td>
+                                <td>El acceso se logró mediante campañas de <strong>spearphishing</strong> con archivos adjuntos de Microsoft Office infectados con macros, complementadas con <strong>drive-by compromise</strong> a través del marco <code>FakeUpdates / SocGhoulish</code> en sitios web comprometidos.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Vulnerabilidad Explotada</strong></td>
+                                <td>Se explotó el factor humano mediante ingeniería social (interacción del usuario con alertas o macros engañosas), combinada con el robo y abuso de credenciales válidas, sistemas obsoletos y vulnerabilidades en servidores.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Etapas del Ataque</strong></td>
+                                <td>
+                                    <strong>1)</strong> Acceso inicial.<br>
+                                    <strong>2)</strong> Ejecución y persistencia mediante scripts (<code>VBA</code>, <code>JavaScript</code>, <code>PowerShell</code>).<br>
+                                    <strong>3)</strong> Movimiento lateral y escalada de privilegios con herramientas como <code>Mimikatz</code> y <code>PoshC2</code>.<br>
+                                    <strong>4)</strong> Exfiltración masiva de datos vía <code>Rclone</code> y <code>Mega</code>.<br>
+                                    <strong>5)</strong> Inhibición de mecanismos de seguridad.<br>
+                                    <strong>6)</strong> Impacto con el cifrado masivo de archivos (extensión <code>.doppeled</code>) y despliegue de notas de rescate.
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Sistemas o Servicios Comprometidos</strong></td>
+                                <td>Los daños afectaron la infraestructura de red empresarial de Tecnologías de la Información (IT) de PEMEX, además de la exfiltración de información sobre arquitecturas de Tecnologías de la Operación (OT), afectando aproximadamente el <strong>5% de sus equipos</strong> y <strong>180,000 archivos</strong>.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Duración del Incidente</strong></td>
+                                <td>Se estima una duración aproximada de <strong>dos meses</strong>, abarcando desde la infiltración inicial a principios de <strong>septiembre de 2019</strong> hasta la detonación masiva el <strong>10 de noviembre de 2019</strong>.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Mecanismos de Detección y Respuesta</strong></td>
+                                <td>La detección se apoyó en el análisis de tráfico de red anómalo y registros en endpoints, mientras que la respuesta obligó a una desconexión de emergencia de sistemas y la adopción temporal de procesos operativos manuales.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- 3: EVALUACIÓN DEL IMPACTO (MODELO CIA) -->
+            <div style="margin-bottom: 3rem;">
+                <h3 style="color: var(--accent-purple); font-size: 1.35rem; margin-bottom: 1rem; border-bottom: 1px dashed var(--card-border); padding-bottom: 0.5rem;">
+                    <i class="fas fa-shield-alt"></i> 4. Evaluación del Impacto (Modelo CIA)
+                </h3>
+                <div class="results-table-wrapper">
+                    <table class="results-table">
+                        <thead>
+                            <tr>
+                                <th style="width: 20%;">Principio</th>
+                                <th style="width: 40%;">Descripción del Impacto</th>
+                                <th style="width: 40%;">Evidencia del Caso</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Confidencialidad</strong></td>
+                                <td>Exfiltración sistemática y posterior divulgación en la Darknet de propiedad intelectual, esquemas de red industrial y credenciales corporativas tras negarse al pago del rescate.</td>
+                                <td>Se exfiltraron alrededor de <strong>5.8 GB de datos comprimidos</strong> entre los que se encuentran manuales de control operativo y diagramas de arquitectura de red (INL, 2020), así como directorios con usuarios y contraseñas de administradores de sistemas (ASF, 2019).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Integridad</strong></td>
+                                <td>Alteración de sistemas de almacenamiento y destrucción de las capacidades de recuperación inherentes del sistema operativo.</td>
+                                <td>Se cifraron volúmenes enteros de estaciones de trabajo (Mandiant, 2020) y se eliminaron permanentemente los <strong>Puntos de Restauración</strong> y las <strong>Copias de Sombra de Volumen (<em>Volume Shadow Copies</em>)</strong> antes del cifrado, lo que impidió la recuperación local (ESET Research, 2020).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Disponibilidad</strong></td>
+                                <td>Parálisis por aislamiento preventivo de la infraestructura de red corporativa, colapso de los portales de facturación comercial e interrupción en la logística de distribución.</td>
+                                <td>Desconexión física y lógica de terminales administrativas a nivel nacional (ENISA, 2021) y caída sistémica de los portales transaccionales de Pemex (Lakshmanan, R., 2019, noviembre 13).</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- 4: CÁLCULO DEL COSTO TOTAL DEL CIBERATAQUE -->
+            <div style="margin-bottom: 3rem;">
+                <h3 style="color: var(--accent-purple); font-size: 1.35rem; margin-bottom: 1rem; border-bottom: 1px dashed var(--card-border); padding-bottom: 0.5rem;">
+                    <i class="fas fa-coins"></i> 5. Cálculo del Costo Total del Ciberataque
+                </h3>
+                <div class="results-table-wrapper">
+                    <table class="results-table">
+                        <thead>
+                            <tr>
+                                <th style="width: 28%;">Tipo de Costo</th>
+                                <th>Descripción</th>
+                                <th style="width: 25%;">Estimación (MXN)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Pérdidas operativas</strong></td>
+                                <td>Días de inactividad, cancelación de operaciones o servicios.</td>
+                                <td><code>$383,500,000</code></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Daños reputacionales</strong></td>
+                                <td>Pérdida de clientes, caída en el valor de acciones, pérdida de la confianza.</td>
+                                <td><code>$50,000,000</code></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Costos técnicos</strong></td>
+                                <td>Recuperación de sistemas, consultorías externas, reemplazo de equipos.</td>
+                                <td><code>$95,600,000</code></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Costos legales / regulatorios</strong></td>
+                                <td>Multas, demandas o sanciones por incumplimiento (GDPR, ISO, etc.).</td>
+                                <td><code>$10,000,000</code></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Pago de rescate o extorsión</strong></td>
+                                <td>En caso de ransomware, monto pagado o solicitado.</td>
+                                <td><code>$95,064,640</code></td>
+                            </tr>
+                            <tr class="total-row">
+                                <td>Total Estimado</td>
+                                <td>Suma total en pesos mexicanos (MXN).</td>
+                                <td><code>$634,164,640</code></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="step-box">
+                    <p>La conversión de dólares (USD) a pesos mexicanos (MXN) en el rubro emitido por el <strong>Banco de México (Banxico)</strong> correspondiente al año 2019 es de <code>$19.12 MXN</code> por dólar.</p>
+                    <p>Por otro lado, el costo total estimado del ataque fue de casi <strong><code>$634.2 millones de pesos mexicanos</code></strong> frente al presupuesto de Pemex. Según la industria tecnológica de aquel año, la inversión específica destinada para el software y servicios de ciberseguridad rondaba los <strong><code>80 millones de pesos</code></strong>. Esto significaba que el costo de recuperación e impacto del ransomware <code>DoppelPaymer</code> fue <strong>casi 8 veces mayor</strong> que el presupuesto destinado a prevenirlo. Esto demuestra financieramente que la seguridad debe tratarse como una inversión crítica de infraestructura.</p>
+                </div>
+            </div>
+
+            <!-- CONCLUSIÓN: LECCIONES APRENDIDAS Y RECOMENDACIONES -->
+            <div style="margin-bottom: 3rem;">
+                <h3 style="color: var(--accent-purple); font-size: 1.35rem; margin-bottom: 1rem; border-bottom: 1px dashed var(--card-border); padding-bottom: 0.5rem;">
+                    <i class="fas fa-lightbulb"></i> 6. Conclusión: Lecciones Aprendidas y Recomendaciones
+                </h3>
+
+                <div class="step-box">
+                    <p><strong>Fallas técnicas que facilitaron el compromiso masivo:</strong></p>
+                    <ul style="margin-left: 1.5rem; color: var(--text-muted); text-align: justify; margin-bottom: 1rem;">
+                        <li style="margin-bottom: 0.4rem;"><strong>Sistemas obsoletos:</strong> Más del <strong>76% de los servidores comprometidos</strong> utilizaban versiones antiguas de Windows sin soporte.</li>
+                        <li style="margin-bottom: 0.4rem;"><strong>Falta de gestión de parches:</strong> Sin actualización a parches recientes de las vulnerabilidades en <code>Microsoft SharePoint</code>, parches que habían sido publicados meses antes del ataque.</li>
+                        <li><strong>Carencias en controles de seguridad:</strong> Inventario desactualizado respecto al software autorizado y no autorizado, ausencia de agentes de protección avanzada (EDR) y escasa comunicación interna.</li>
+                    </ul>
+
+                    <p><strong>Medidas preventivas para mitigar ransomware:</strong></p>
+                    <ul style="margin-left: 1.5rem; color: var(--text-muted); text-align: justify;">
+                        <li style="margin-bottom: 0.4rem;">Gestión estricta en actualizaciones recientes y aplicación de parches periódicos.</li>
+                        <li style="margin-bottom: 0.4rem;">Controles técnicos básicos implementando agentes de protección avanzada, inventario de activos, monitoreo continuo y pruebas de penetración regulares.</li>
+                        <li>Capacitación continua en ciberseguridad y concientización contra <em>phishing</em> y malware.</li>
+                    </ul>
+                </div>
+
+                <div class="step-box">
+                    <p><strong>Normas y leyes aplicables al caso:</strong></p>
+                    <ul style="margin-left: 1.5rem; color: var(--text-muted); text-align: justify; margin-bottom: 1rem;">
+                        <li style="margin-bottom: 0.5rem;">
+                            <strong>Marco jurídico nacional:</strong>
+                            <ol type="a" style="margin-left: 1.5rem; margin-top: 0.3rem;">
+                                <li>Ley Federal de Protección de Datos Personales en Posesión de los Particulares (<code>LFPDPPP</code>) / Sujetos Obligados.</li>
+                                <li>Ley de Seguridad Nacional.</li>
+                            </ol>
+                            <em>Nota: Al no existir una ley general específica para ciberseguridad en México, se recomienda avanzar hacia una legislación nacional homologada (similar a la Directiva NIS de la Unión Europea) que obligue a las infraestructuras críticas a cumplir estándares mínimos de resiliencia.</em>
+                        </li>
+                        <li>
+                            <strong>Normas y marcos internacionales aplicables:</strong>
+                            <ol type="a" style="margin-left: 1.5rem; margin-top: 0.3rem;">
+                                <li><code>ISO/IEC 27001</code> (Gestión de seguridad de la información).</li>
+                                <li><code>NIST Cybersecurity Framework (NIST CSF)</code> (EE. UU.), aplicable como guía técnica en Latinoamérica.</li>
+                                <li><code>OEA</code> — Estrategia Interamericana de Ciberseguridad.</li>
+                            </ol>
+                        </li>
+                    </ul>
+
+                    <p><strong>Conclusiones finales:</strong><br>
+                    El ataque a PEMEX en 2019 reveló graves fallas en la gestión tecnológica: sistemas obsoletos, falta de parches de seguridad y controles débiles de ciberseguridad, lo que expuso información sensible. Para prevenir incidentes similares se recomienda fortalecer los CERTs nacionales y regionales, establecer mecanismos obligatorios de reporte de incidentes y realizar auditorías externas en infraestructura crítica. En México y Latinoamérica, la adopción de marcos legales claros, estándares internacionales (<code>ISO/IEC 27001</code>, <code>NIST CSF</code>), instituciones sólidas y capacitación continua del personal son claves. El caso demuestra que la ciberseguridad debe ser parte esencial de la protección de la infraestructura crítica, no una reacción posterior a los ataques.</p>
+                </div>
+            </div>
+
+            <!-- BIBLIOGRAFÍA -->
+            <div style="margin-bottom: 3rem;">
+                <h4 style="color: var(--accent-purple); margin-bottom: 1rem;"><i class="fas fa-bookmark"></i> Bibliografía</h4>
+                <ul style="margin-left: 1.5rem; color: var(--text-muted); font-size: 0.88rem; text-align: justify;">
+                    <li style="margin-bottom: 0.5rem;">Auditoría Superior de la Federación. (2019). <em>Evaluación y Fiscalización de las Tecnologías de la Información y Comunicaciones de Petróleos Mexicanos (Auditoría de Desempeño Núm. 413, Informe Individual del Resultado de la Fiscalización Superior de la Cuenta Pública 2019)</em>. Cámara de Diputados. https://www.asf.gob.mx/Trans/Informes/IR2019b/Documentos/Auditorias/2019_0413_a.pdf</li>
+                    <li style="margin-bottom: 0.5rem;">Cybersecurity for the Operational Technology Environment (CyOTE). (2022, 31 de diciembre). <em>Precursor analysis report: Doppelpaymer ransomware attack on Petroleos Mexicanos (PEMEX) 2019</em>.</li>
+                    <li style="margin-bottom: 0.5rem;">Centro de Estudios de las Finanzas Públicas. (2023). <em>Indicadores Económicos de Coyuntura (Reporte basado en datos del Banco de México)</em>. http://docencia.uaeh.edu.mx/estudios-pertinencia/docs/AGENDA%20ECONOMICA/Indicadores%20Economicos%20de%20Coyuntura%20III.pdf</li>
+                    <li style="margin-bottom: 0.5rem;">Computing. (2019, 18 de noviembre). <em>La petrolera Pemex, víctima de un ransomware de 5 millones de dólares</em>. https://www.computing.es/noticias/la-petrolera-pemex-victima-de-un-ransomware-de-5-millones-de-dolares/</li>
+                    <li style="margin-bottom: 0.5rem;">CrowdStrike. (2019, 12 de julio). <em>CrowdStrike Discovers New DoppelPaymer Ransomware &amp; Dridex Variant</em>. https://www.crowdstrike.com/en-us/blog/doppelpaymer-ransomware-and-dridex-2/</li>
+                    <li style="margin-bottom: 0.5rem;">ESET Research. (2020). <em>In-Depth Analysis of DoppelPaymer’s Crypto-Routines, Process Termination, and System Recovery Sabotage</em>. WeLiveSecurity. https://www.welivesecurity.com/threat-research/</li>
+                    <li style="margin-bottom: 0.5rem;">European Union Agency for Cybersecurity. (2021). <em>ENISA Threat Landscape: Ransomware Attacks on Critical Infrastructure</em>. ENISA Publications Office. https://www.enisa.europa.eu/publications/enisa-threat-landscape-2021</li>
+                    <li style="margin-bottom: 0.5rem;">Idaho National Laboratory. (2020). <em>Precursor Analysis Report: DoppelPaymer Ransomware Attack on Petróleos Mexicanos (CyOTE Case Study Series)</em>. Cybersecurity for the Operational Technology Environment (CyOTE) Program, U.S. Department of Energy. https://www.osti.gov/biblio/1826042</li>
+                    <li style="margin-bottom: 0.5rem;">Instituto Mexicano para la Competitividad [IMCO]. (2023). <em>Pemex en la mira: Resultados al cuarto trimestre</em>. https://imco.org.mx/wp-content/uploads/2023/02/Pemex-en-la-mira_4T2022.pdf</li>
+                    <li style="margin-bottom: 0.5rem;">Lakshmanan, R. (2019, noviembre 13). <em>Mexican State Oil Giant Pemex Hit by DoppelPaymer Ransomware Attack</em>. The Hacker News. https://thehackernews.com/2019/11/pemex-ransomware-attack.html</li>
+                    <li style="margin-bottom: 0.5rem;">Mandiant. (2020). <em>Big Game Hunting with DoppelPaymer: Lateral Movement, Evasion Techniques, and Volume Shadow Deletion</em>. FireEye Mandiant Threat Intelligence Blog. https://www.mandiant.com/resources/blog/unc1151-and-doppelpaymer-tactics</li>
+                    <li style="margin-bottom: 0.5rem;">MITRE. (2025, 16 de abril). <em>Drive-by compromise</em>. MITRE ATT&amp;CK. https://attack.mitre.org/techniques/T0817/</li>
+                    <li style="margin-bottom: 0.5rem;">Mizzi, A. (2025). <em>Diary of an IT Madman: A Story of Systems, Start-ups, and Surviving the Digital Revolution</em>. Independently Published.</li>
+                    <li style="margin-bottom: 0.5rem;">Petróleos Mexicanos. (2019, 11 de noviembre). <em>Pemex opera con normalidad (Comunicado nacional 48)</em>. https://www.pemex.com/saladeprensa/boletines_nacionales/Paginas/2019-47_nacional.aspx</li>
+                    <li>The Block. (2019, 14 de noviembre). <em>Hackers demand $5M in bitcoin from Mexico's national oil company Pemex</em>. https://www.theblock.co/news/ecosystems/2019-11-14-hackers-demand-5m-in-bitcoin-from-mexicos-national-oil-company-pemex-47099</li>
+                </ul>
+            </div>
+
+            <div style="text-align: center; margin-top: 4rem; border-top: 1px solid var(--card-border); padding-top: 3rem;">
+                <h4 style="color: var(--light-purple); margin-bottom: 1.5rem;">Reporte Oficial</h4>
+                <a href="reportes/Equipo5-act01.pdf" class="download-btn" download>
+                    <i class="fas fa-file-pdf"></i> Descargar Reporte (PDF)
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Karla Vanessa Gonzalez Espinoza ("Vane")</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
